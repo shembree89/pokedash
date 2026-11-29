@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-11-27",
+  "refreshedAt": "2026-11-29",
   "source": "sample; enriched via pokeapi.co/api/v2/pokemon; megas from pokeapi.co",
   "pokemon": {
     "Amoonguss": {
@@ -7350,6 +7350,42 @@
       },
       "abilities": [
         "Piercing Drill"
+      ]
+    },
+    "Raichu-Alola": {
+      "name": "Raichu-Alola",
+      "types": [
+        "Electric",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 85,
+        "def": 50,
+        "spa": 95,
+        "spd": 85,
+        "spe": 110
+      },
+      "abilities": [
+        "Surge Surfer"
+      ]
+    },
+    "Beedrill-Mega": {
+      "name": "Beedrill-Mega",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 150,
+        "def": 40,
+        "spa": 15,
+        "spd": 80,
+        "spe": 145
+      },
+      "abilities": [
+        "Adaptability"
       ]
     }
   }

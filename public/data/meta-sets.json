@@ -1,13 +1,27 @@
 {
   "format": "VGC",
   "regulation": "Reg M-A",
-  "refreshedAt": "2026-11-27",
+  "refreshedAt": "2026-11-29",
   "source": "pikalytics.com/ai/pokedex/championstournaments (data date 2026-05)",
   "sets": {
+    "Sneasler": [
+      {
+        "name": "Most common",
+        "usage": 0.8297,
+        "ability": "Unburden",
+        "item": "White Herb",
+        "moves": [
+          "Close Combat",
+          "Protect",
+          "Dire Claw",
+          "Fake Out"
+        ]
+      }
+    ],
     "Rillaboom": [
       {
         "name": "Most common",
-        "usage": 0.9956,
+        "usage": 0.991,
         "ability": "Grassy Surge",
         "item": "Miracle Seed",
         "moves": [
@@ -18,24 +32,10 @@
         ]
       }
     ],
-    "Sneasler": [
-      {
-        "name": "Most common",
-        "usage": 0.8468,
-        "ability": "Unburden",
-        "item": "White Herb",
-        "moves": [
-          "Close Combat",
-          "Dire Claw",
-          "Protect",
-          "Fake Out"
-        ]
-      }
-    ],
     "Incineroar": [
       {
         "name": "Most common",
-        "usage": 0.996,
+        "usage": 0.9951,
         "ability": "Intimidate",
         "item": "Sitrus Berry",
         "moves": [
@@ -49,21 +49,35 @@
     "Kingambit": [
       {
         "name": "Most common",
-        "usage": 0.9938,
+        "usage": 0.9937,
         "ability": "Defiant",
         "item": "Chople Berry",
         "moves": [
           "Kowtow Cleave",
           "Sucker Punch",
-          "Protect",
-          "Iron Head"
+          "Iron Head",
+          "Protect"
+        ]
+      }
+    ],
+    "Basculegion": [
+      {
+        "name": "Most common",
+        "usage": 0.8988,
+        "ability": "Adaptability",
+        "item": "Life Orb",
+        "moves": [
+          "Last Respects",
+          "Aqua Jet",
+          "Wave Crash",
+          "Protect"
         ]
       }
     ],
     "Charizard-Mega-Y": [
       {
         "name": "Most common",
-        "usage": 0.8459,
+        "usage": 0.8248,
         "ability": "Blaze",
         "item": "Charizardite Y",
         "moves": [
@@ -74,52 +88,10 @@
         ]
       }
     ],
-    "Archaludon": [
-      {
-        "name": "Most common",
-        "usage": 0.9845,
-        "ability": "Stamina",
-        "item": "Leftovers",
-        "moves": [
-          "Protect",
-          "Electro Shot",
-          "Dragon Pulse",
-          "Snarl"
-        ]
-      }
-    ],
-    "Raichu-Mega-Y": [
-      {
-        "name": "Most common",
-        "usage": 0.969,
-        "ability": "Lightning Rod",
-        "item": "Raichunite Y",
-        "moves": [
-          "Zap Cannon",
-          "Focus Blast",
-          "Protect",
-          "Fake Out"
-        ]
-      }
-    ],
-    "Basculegion": [
-      {
-        "name": "Most common",
-        "usage": 0.8201,
-        "ability": "Adaptability",
-        "item": "Choice Scarf",
-        "moves": [
-          "Last Respects",
-          "Wave Crash",
-          "Aqua Jet",
-          "Protect"
-        ]
-      }
-    ],
     "Garchomp": [
       {
         "name": "Most common",
-        "usage": 0.9819,
+        "usage": 0.9866,
         "ability": "Rough Skin",
         "item": "Choice Scarf",
         "moves": [
@@ -130,10 +102,24 @@
         ]
       }
     ],
+    "Raichu-Mega-Y": [
+      {
+        "name": "Most common",
+        "usage": 0.9681,
+        "ability": "Lightning Rod",
+        "item": "Raichunite Y",
+        "moves": [
+          "Zap Cannon",
+          "Focus Blast",
+          "Protect",
+          "Fake Out"
+        ]
+      }
+    ],
     "Gholdengo": [
       {
         "name": "Most common",
-        "usage": 0.9987,
+        "usage": 1,
         "ability": "Good as Gold",
         "item": "Life Orb",
         "moves": [
@@ -144,122 +130,10 @@
         ]
       }
     ],
-    "Pelipper": [
-      {
-        "name": "Most common",
-        "usage": 0.9905,
-        "ability": "Drizzle",
-        "item": "Sitrus Berry",
-        "moves": [
-          "Hurricane",
-          "Weather Ball",
-          "Wide Guard",
-          "Tailwind"
-        ]
-      }
-    ],
-    "Garchomp-Mega-Z": [
-      {
-        "name": "Most common",
-        "usage": 0.9612,
-        "ability": "Rough Skin",
-        "item": "Garchompite Z",
-        "moves": [
-          "Protect",
-          "Power Gem",
-          "Earth Power",
-          "Dragon Pulse"
-        ]
-      }
-    ],
-    "Farigiraf": [
-      {
-        "name": "Most common",
-        "usage": 0.9929,
-        "ability": "Armor Tail",
-        "item": "Sitrus Berry",
-        "moves": [
-          "Trick Room",
-          "Helping Hand",
-          "Psychic",
-          "Protect"
-        ]
-      }
-    ],
-    "Floette-Eternal-Mega": [
-      {
-        "name": "Most common",
-        "usage": 0.9573,
-        "ability": "Flower Veil",
-        "item": "Floettite",
-        "moves": [
-          "Protect",
-          "Dazzling Gleam",
-          "Calm Mind",
-          "Moonblast"
-        ]
-      }
-    ],
-    "Golisopod-Mega": [
-      {
-        "name": "Most common",
-        "usage": 0.9597,
-        "ability": "Emergency Exit",
-        "item": "Golisopite",
-        "moves": [
-          "Leech Life",
-          "Protect",
-          "Iron Head",
-          "Sucker Punch"
-        ]
-      }
-    ],
-    "Sylveon": [
-      {
-        "name": "Most common",
-        "usage": 0.991,
-        "ability": "Pixilate",
-        "item": "Fairy Feather",
-        "moves": [
-          "Hyper Voice",
-          "Detect",
-          "Quick Attack",
-          "Hyper Beam"
-        ]
-      }
-    ],
-    "Volcarona": [
-      {
-        "name": "Most common",
-        "usage": 0.9948,
-        "ability": "Flame Body",
-        "item": "Rocky Helmet",
-        "moves": [
-          "Struggle Bug",
-          "Rage Powder",
-          "Protect",
-          "Overheat"
-        ]
-      }
-    ],
-    "Indeedee": [
-      {
-        "name": "Most common",
-        "usage": 0.9873,
-        "ability": "Psychic Surge",
-        "item": "Choice Scarf",
-        "moves": [
-          "Trick Room",
-          "Expanding Force",
-          "Follow Me",
-          "Helping Hand"
-        ]
-      }
-    ],
     "Whimsicott": [
       {
         "name": "Most common",
-        "usage": 0.9957,
+        "usage": 0.9847,
         "ability": "Prankster",
         "item": "Focus Sash",
         "moves": [
@@ -270,52 +144,66 @@
         ]
       }
     ],
-    "Sinistcha": [
+    "Floette-Eternal-Mega": [
       {
         "name": "Most common",
-        "usage": 0.9921,
-        "ability": "Hospitality",
-        "item": "Colbur Berry",
+        "usage": 0.9632,
+        "ability": "Flower Veil",
+        "item": "Floettite",
         "moves": [
-          "Matcha Gotcha",
-          "Rage Powder",
           "Protect",
-          "Trick Room"
+          "Dazzling Gleam",
+          "Calm Mind",
+          "Moonblast"
+        ]
+      }
+    ],
+    "Archaludon": [
+      {
+        "name": "Most common",
+        "usage": 0.9715,
+        "ability": "Stamina",
+        "item": "Leftovers",
+        "moves": [
+          "Electro Shot",
+          "Protect",
+          "Dragon Pulse",
+          "Snarl"
+        ]
+      }
+    ],
+    "Farigiraf": [
+      {
+        "name": "Most common",
+        "usage": 0.9946,
+        "ability": "Armor Tail",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Trick Room",
+          "Psychic",
+          "Helping Hand",
+          "Protect"
         ]
       }
     ],
     "Salamence-Mega": [
       {
         "name": "Most common",
-        "usage": 0.9642,
+        "usage": 0.978,
         "ability": "Intimidate",
         "item": "Salamencite",
         "moves": [
           "Protect",
           "Hyper Voice",
-          "Tailwind",
-          "Draco Meteor"
-        ]
-      }
-    ],
-    "Venusaur": [
-      {
-        "name": "Most common",
-        "usage": 0.9891,
-        "ability": "Chlorophyll",
-        "item": "Focus Sash",
-        "moves": [
-          "Sludge Bomb",
-          "Protect",
-          "Sleep Powder",
-          "Leaf Storm"
+          "Draco Meteor",
+          "Tailwind"
         ]
       }
     ],
     "Staraptor-Mega": [
       {
         "name": "Most common",
-        "usage": 0.9526,
+        "usage": 0.9742,
         "ability": "Intimidate",
         "item": "Staraptite",
         "moves": [
@@ -326,52 +214,80 @@
         ]
       }
     ],
-    "Grimmsnarl": [
+    "Pelipper": [
       {
         "name": "Most common",
-        "usage": 0.9974,
-        "ability": "Prankster",
-        "item": "Light Clay",
+        "usage": 0.9929,
+        "ability": "Drizzle",
+        "item": "Sitrus Berry",
         "moves": [
-          "Light Screen",
-          "Reflect",
-          "Spirit Break",
-          "Parting Shot"
+          "Hurricane",
+          "Weather Ball",
+          "Wide Guard",
+          "Tailwind"
+        ]
+      }
+    ],
+    "Sinistcha": [
+      {
+        "name": "Most common",
+        "usage": 0.9967,
+        "ability": "Hospitality",
+        "item": "Rocky Helmet",
+        "moves": [
+          "Rage Powder",
+          "Matcha Gotcha",
+          "Protect",
+          "Trick Room"
+        ]
+      }
+    ],
+    "Milotic": [
+      {
+        "name": "Most common",
+        "usage": 0.9794,
+        "ability": "Competitive",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Protect",
+          "Scald",
+          "Ice Beam",
+          "Icy Wind"
+        ]
+      }
+    ],
+    "Sylveon": [
+      {
+        "name": "Most common",
+        "usage": 0.9987,
+        "ability": "Pixilate",
+        "item": "Fairy Feather",
+        "moves": [
+          "Hyper Voice",
+          "Detect",
+          "Hyper Beam",
+          "Quick Attack"
         ]
       }
     ],
     "Tyranitar-Mega": [
       {
         "name": "Most common",
-        "usage": 0.9891,
+        "usage": 0.9944,
         "ability": "Sand Stream",
         "item": "Tyranitarite",
         "moves": [
           "Protect",
           "Rock Slide",
           "Knock Off",
-          "Low Kick"
-        ]
-      }
-    ],
-    "Delphox-Mega": [
-      {
-        "name": "Most common",
-        "usage": 0.9186,
-        "ability": "Blaze",
-        "item": "Delphoxite",
-        "moves": [
-          "Protect",
-          "Heat Wave",
-          "Nasty Plot",
-          "Psychic"
+          "Dragon Dance"
         ]
       }
     ],
     "Primarina": [
       {
         "name": "Most common",
-        "usage": 0.9971,
+        "usage": 0.9928,
         "ability": "Liquid Voice",
         "item": "Leftovers",
         "moves": [
@@ -382,52 +298,24 @@
         ]
       }
     ],
-    "Raichu-Mega-X": [
+    "Volcarona": [
       {
         "name": "Most common",
-        "usage": 0.9839,
-        "ability": "Lightning Rod",
-        "item": "Raichunite X",
-        "moves": [
-          "Fake Out",
-          "Volt Tackle",
-          "Volt Switch",
-          "Feint"
-        ]
-      }
-    ],
-    "Milotic": [
-      {
-        "name": "Most common",
-        "usage": 0.9862,
-        "ability": "Competitive",
-        "item": "Leftovers",
+        "usage": 0.997,
+        "ability": "Flame Body",
+        "item": "Grassy Seed",
         "moves": [
           "Protect",
-          "Scald",
-          "Ice Beam",
-          "Icy Wind"
-        ]
-      }
-    ],
-    "Arcanine-Hisui": [
-      {
-        "name": "Most common",
-        "usage": 0.9538,
-        "ability": "Rock Head",
-        "item": "Focus Sash",
-        "moves": [
-          "Flare Blitz",
-          "Protect",
-          "Head Smash",
-          "Extreme Speed"
+          "Struggle Bug",
+          "Rage Powder",
+          "Quiver Dance"
         ]
       }
     ],
     "Excadrill": [
       {
         "name": "Most common",
-        "usage": 0.9731,
+        "usage": 0.9907,
         "ability": "Sand Rush",
         "item": "Focus Sash",
         "moves": [
@@ -438,52 +326,52 @@
         ]
       }
     ],
-    "Gengar-Mega": [
+    "Garchomp-Mega-Z": [
       {
         "name": "Most common",
-        "usage": 0.9423,
-        "ability": "Cursed Body",
-        "item": "Gengarite",
+        "usage": 0.9288,
+        "ability": "Rough Skin",
+        "item": "Garchompite Z",
         "moves": [
           "Protect",
-          "Shadow Ball",
-          "Sludge Bomb",
-          "Perish Song"
+          "Power Gem",
+          "Earth Power",
+          "Dragon Pulse"
         ]
       }
     ],
-    "Indeedee-F": [
+    "Indeedee": [
       {
         "name": "Most common",
-        "usage": 0.9855,
+        "usage": 0.9968,
         "ability": "Psychic Surge",
         "item": "Rocky Helmet",
         "moves": [
+          "Trick Room",
           "Follow Me",
           "Helping Hand",
-          "Psychic",
-          "Trick Room"
+          "Expanding Force"
         ]
       }
     ],
-    "Politoed": [
+    "Golisopod-Mega": [
       {
         "name": "Most common",
-        "usage": 0.9861,
-        "ability": "Drizzle",
-        "item": "Sitrus Berry",
+        "usage": 0.948,
+        "ability": "Emergency Exit",
+        "item": "Golisopite",
         "moves": [
+          "Leech Life",
+          "Iron Head",
           "Protect",
-          "Weather Ball",
-          "Ice Beam",
-          "Muddy Water"
+          "Sucker Punch"
         ]
       }
     ],
     "Froslass-Mega": [
       {
         "name": "Most common",
-        "usage": 0.8248,
+        "usage": 0.8497,
         "ability": "Cursed Body",
         "item": "Froslassite",
         "moves": [
@@ -494,108 +382,108 @@
         ]
       }
     ],
-    "Dragonite-Mega": [
+    "Arcanine-Hisui": [
       {
         "name": "Most common",
-        "usage": 0.6358,
-        "ability": "Inner Focus",
-        "item": "Dragoninite",
+        "usage": 0.9663,
+        "ability": "Rock Head",
+        "item": "Focus Sash",
         "moves": [
+          "Flare Blitz",
           "Protect",
-          "Dragon Pulse",
-          "Tailwind",
-          "Heat Wave"
+          "Extreme Speed",
+          "Head Smash"
         ]
       }
     ],
-    "Kommo-o": [
+    "Venusaur": [
       {
         "name": "Most common",
-        "usage": 0.7851,
-        "ability": "Soundproof",
-        "item": "Leftovers",
+        "usage": 0.9784,
+        "ability": "Chlorophyll",
+        "item": "Focus Sash",
         "moves": [
+          "Sludge Bomb",
           "Protect",
-          "Clanging Scales",
-          "Aura Sphere",
-          "Clangorous Soul"
+          "Sleep Powder",
+          "Leaf Storm"
         ]
       }
     ],
-    "Gardevoir-Mega": [
+    "Indeedee-F": [
       {
         "name": "Most common",
-        "usage": 0.7363,
-        "ability": "Trace",
-        "item": "Gardevoirite",
+        "usage": 0.988,
+        "ability": "Psychic Surge",
+        "item": "Rocky Helmet",
         "moves": [
-          "Hyper Voice",
-          "Protect",
-          "Expanding Force",
-          "Calm Mind"
+          "Follow Me",
+          "Helping Hand",
+          "Trick Room",
+          "Psychic"
         ]
       }
     ],
-    "Torkoal": [
+    "Delphox-Mega": [
       {
         "name": "Most common",
-        "usage": 0.9923,
-        "ability": "Drought",
-        "item": "Charcoal",
+        "usage": 0.9559,
+        "ability": "Blaze",
+        "item": "Delphoxite",
         "moves": [
-          "Eruption",
+          "Heat Wave",
           "Protect",
-          "Weather Ball",
-          "Earth Power"
+          "Nasty Plot",
+          "Psychic"
         ]
       }
     ],
-    "Annihilape": [
+    "Grimmsnarl": [
       {
         "name": "Most common",
-        "usage": 0.9885,
-        "ability": "Defiant",
-        "item": "Choice Scarf",
+        "usage": 0.9934,
+        "ability": "Prankster",
+        "item": "Light Clay",
         "moves": [
-          "Close Combat",
-          "Protect",
-          "Shadow Claw",
-          "Rage Fist"
+          "Light Screen",
+          "Reflect",
+          "Parting Shot",
+          "Spirit Break"
         ]
       }
     ],
-    "Swampert-Mega": [
+    "Gengar-Mega": [
       {
         "name": "Most common",
-        "usage": 0.6186,
-        "ability": "Torrent",
-        "item": "Swampertite",
+        "usage": 0.9184,
+        "ability": "Cursed Body",
+        "item": "Gengarite",
         "moves": [
           "Protect",
-          "Wave Crash",
-          "Ice Punch",
-          "Earthquake"
+          "Shadow Ball",
+          "Sludge Bomb",
+          "Perish Song"
         ]
       }
     ],
-    "Armarouge": [
+    "Raichu-Mega-X": [
       {
         "name": "Most common",
-        "usage": 0.8696,
-        "ability": "Flash Fire",
-        "item": "Life Orb",
+        "usage": 0.9733,
+        "ability": "Lightning Rod",
+        "item": "Raichunite X",
         "moves": [
-          "Armor Cannon",
-          "Expanding Force",
-          "Protect",
-          "Wide Guard"
+          "Fake Out",
+          "Volt Tackle",
+          "Volt Switch",
+          "Feint"
         ]
       }
     ],
     "Camerupt-Mega": [
       {
         "name": "Most common",
-        "usage": 0.8958,
+        "usage": 0.914,
         "ability": "Solid Rock",
         "item": "Cameruptite",
         "moves": [
@@ -606,10 +494,122 @@
         ]
       }
     ],
+    "Gardevoir-Mega": [
+      {
+        "name": "Most common",
+        "usage": 0.6563,
+        "ability": "Trace",
+        "item": "Gardevoirite",
+        "moves": [
+          "Protect",
+          "Hyper Voice",
+          "Expanding Force",
+          "Thunderbolt"
+        ]
+      }
+    ],
+    "Torkoal": [
+      {
+        "name": "Most common",
+        "usage": 0.9969,
+        "ability": "Drought",
+        "item": "Charcoal",
+        "moves": [
+          "Protect",
+          "Eruption",
+          "Weather Ball",
+          "Heat Wave"
+        ]
+      }
+    ],
+    "Dragonite-Mega": [
+      {
+        "name": "Most common",
+        "usage": 0.5957,
+        "ability": "Inner Focus",
+        "item": "Dragoninite",
+        "moves": [
+          "Protect",
+          "Dragon Pulse",
+          "Tailwind",
+          "Heat Wave"
+        ]
+      }
+    ],
+    "Armarouge": [
+      {
+        "name": "Most common",
+        "usage": 0.6591,
+        "ability": "Flash Fire",
+        "item": "Focus Sash",
+        "moves": [
+          "Armor Cannon",
+          "Expanding Force",
+          "Wide Guard",
+          "Protect"
+        ]
+      }
+    ],
+    "Politoed": [
+      {
+        "name": "Most common",
+        "usage": 0.9902,
+        "ability": "Drizzle",
+        "item": "Sitrus Berry",
+        "moves": [
+          "Protect",
+          "Weather Ball",
+          "Muddy Water",
+          "Perish Song"
+        ]
+      }
+    ],
+    "Swampert-Mega": [
+      {
+        "name": "Most common",
+        "usage": 0.7338,
+        "ability": "Torrent",
+        "item": "Swampertite",
+        "moves": [
+          "Protect",
+          "Wave Crash",
+          "Ice Punch",
+          "Earthquake"
+        ]
+      }
+    ],
+    "Kommo-o": [
+      {
+        "name": "Most common",
+        "usage": 0.8101,
+        "ability": "Soundproof",
+        "item": "Leftovers",
+        "moves": [
+          "Protect",
+          "Aura Sphere",
+          "Clanging Scales",
+          "Clangorous Soul"
+        ]
+      }
+    ],
+    "Annihilape": [
+      {
+        "name": "Most common",
+        "usage": 0.9883,
+        "ability": "Defiant",
+        "item": "Choice Scarf",
+        "moves": [
+          "Close Combat",
+          "Rage Fist",
+          "Protect",
+          "Ice Punch"
+        ]
+      }
+    ],
     "Basculegion-F": [
       {
         "name": "Most common",
-        "usage": 0.9403,
+        "usage": 0.8831,
         "ability": "Swift Swim",
         "item": "Focus Sash",
         "moves": [
@@ -620,68 +620,26 @@
         ]
       }
     ],
-    "Corviknight": [
+    "Glimmora-Mega": [
       {
         "name": "Most common",
-        "usage": 0.9721,
-        "ability": "Mirror Armor",
-        "item": "Leftovers",
+        "usage": 0.9662,
+        "ability": "Toxic Debris",
+        "item": "Glimmoranite",
         "moves": [
-          "Brave Bird",
-          "Roost",
-          "Bulk Up",
-          "Tailwind"
-        ]
-      }
-    ],
-    "Metagross-Mega": [
-      {
-        "name": "Most common",
-        "usage": 0.9364,
-        "ability": "Clear Body",
-        "item": "Metagrossite",
-        "moves": [
-          "Psychic Fangs",
-          "Protect",
-          "Iron Head",
-          "Steel Roller"
-        ]
-      }
-    ],
-    "Vivillon": [
-      {
-        "name": "Most common",
-        "usage": 0.9609,
-        "ability": "Compound Eyes",
-        "item": "Focus Sash",
-        "moves": [
-          "Sleep Powder",
-          "Rage Powder",
-          "Hurricane",
-          "Protect"
-        ]
-      }
-    ],
-    "Ninetales-Alola": [
-      {
-        "name": "Most common",
-        "usage": 0.9745,
-        "ability": "Snow Warning",
-        "item": "Choice Scarf",
-        "moves": [
-          "Blizzard",
-          "Protect",
-          "Aurora Veil",
-          "Moonblast"
+          "Power Gem",
+          "Earth Power",
+          "Sludge Bomb",
+          "Spiky Shield"
         ]
       }
     ],
     "Glimmora": [
       {
         "name": "Most common",
-        "usage": 0.9846,
+        "usage": 0.9785,
         "ability": "Toxic Debris",
-        "item": "Focus Sash",
+        "item": "Life Orb",
         "moves": [
           "Power Gem",
           "Earth Power",
@@ -690,437 +648,595 @@
         ]
       }
     ],
-    "Glimmora-Mega": [
+    "Metagross-Mega": [
       {
         "name": "Most common",
-        "usage": 0.9635,
-        "ability": "Toxic Debris",
-        "item": "Glimmoranite",
+        "usage": 0.9488,
+        "ability": "Clear Body",
+        "item": "Metagrossite",
         "moves": [
-          "Earth Power",
-          "Power Gem",
-          "Sludge Bomb",
-          "Spiky Shield"
+          "Protect",
+          "Psychic Fangs",
+          "Iron Head",
+          "Stomping Tantrum"
+        ]
+      }
+    ],
+    "Ninetales-Alola": [
+      {
+        "name": "Most common",
+        "usage": 0.9941,
+        "ability": "Snow Warning",
+        "item": "Light Clay",
+        "moves": [
+          "Blizzard",
+          "Protect",
+          "Aurora Veil",
+          "Freeze-Dry"
+        ]
+      }
+    ],
+    "Vivillon": [
+      {
+        "name": "Most common",
+        "usage": 0.9799,
+        "ability": "Compound Eyes",
+        "item": "Focus Sash",
+        "moves": [
+          "Sleep Powder",
+          "Hurricane",
+          "Rage Powder",
+          "Protect"
+        ]
+      }
+    ],
+    "Blastoise-Mega": [
+      {
+        "name": "Most common",
+        "usage": 0.6986,
+        "ability": "Rain Dish",
+        "item": "Blastoisinite",
+        "moves": [
+          "Water Spout",
+          "Shell Smash",
+          "Protect",
+          "Dark Pulse"
         ]
       }
     ]
   },
   "distributions": {
-    "Rillaboom": {
-      "species": "Rillaboom",
-      "usage": 0.3737,
-      "moves": [
-        {
-          "name": "Fake Out",
-          "usage": 0.9919
-        },
-        {
-          "name": "Grassy Glide",
-          "usage": 0.9849
-        },
-        {
-          "name": "Wood Hammer",
-          "usage": 0.8794
-        },
-        {
-          "name": "High Horsepower",
-          "usage": 0.5064
-        },
-        {
-          "name": "U-turn",
-          "usage": 0.4552
-        },
-        {
-          "name": "Protect",
-          "usage": 0.1252
-        },
-        {
-          "name": "Superpower",
-          "usage": 0.0166
-        },
-        {
-          "name": "Knock Off",
-          "usage": 0.0105
-        }
-      ],
-      "items": [
-        {
-          "name": "Miracle Seed",
-          "usage": 0.7551
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.0944
-        },
-        {
-          "name": "Eject Button",
-          "usage": 0.062
-        },
-        {
-          "name": "Occa Berry",
-          "usage": 0.0306
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.0221
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Grassy Surge",
-          "usage": 0.9956
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Incineroar",
-          "usage": 0.523
-        },
-        {
-          "species": "Raichu-Mega-Y",
-          "usage": 0.3803
-        },
-        {
-          "species": "Gholdengo",
-          "usage": 0.3227
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.3171
-        },
-        {
-          "species": "Garchomp-Mega-Z",
-          "usage": 0.219
-        },
-        {
-          "species": "Kingambit",
-          "usage": 0.2152
-        }
-      ]
-    },
     "Sneasler": {
       "species": "Sneasler",
-      "usage": 0.346,
+      "usage": 0.3757,
       "moves": [
         {
           "name": "Close Combat",
-          "usage": 0.9969
-        },
-        {
-          "name": "Dire Claw",
-          "usage": 0.7861
+          "usage": 0.9984
         },
         {
           "name": "Protect",
-          "usage": 0.7666
+          "usage": 0.789
+        },
+        {
+          "name": "Dire Claw",
+          "usage": 0.7007
         },
         {
           "name": "Fake Out",
-          "usage": 0.4284
+          "usage": 0.4653
         },
         {
           "name": "Rock Slide",
-          "usage": 0.2312
+          "usage": 0.2715
         },
         {
           "name": "Poison Jab",
-          "usage": 0.1453
+          "usage": 0.1488
+        },
+        {
+          "name": "Gunk Shot",
+          "usage": 0.1458
         },
         {
           "name": "Rock Tomb",
-          "usage": 0.1302
+          "usage": 0.1078
         },
         {
           "name": "Swords Dance",
-          "usage": 0.128
+          "usage": 0.0896
         },
         {
           "name": "Coaching",
-          "usage": 0.095
-        },
-        {
-          "name": "Quick Guard",
-          "usage": 0.0805
+          "usage": 0.084
         }
       ],
       "items": [
         {
           "name": "White Herb",
-          "usage": 0.3734
+          "usage": 0.4874
         },
         {
           "name": "Focus Sash",
-          "usage": 0.1799
+          "usage": 0.1822
         },
         {
           "name": "Psychic Seed",
-          "usage": 0.1658
-        },
-        {
-          "name": "Grassy Seed",
-          "usage": 0.1328
+          "usage": 0.123
         },
         {
           "name": "Electric Seed",
-          "usage": 0.1321
+          "usage": 0.0959
+        },
+        {
+          "name": "Grassy Seed",
+          "usage": 0.0939
         }
       ],
       "abilities": [
         {
           "name": "Unburden",
-          "usage": 0.8468
+          "usage": 0.8297
         },
         {
           "name": "Poison Touch",
-          "usage": 0.1494
+          "usage": 0.161
         }
       ],
       "teammates": [
         {
           "species": "Kingambit",
-          "usage": 0.3885
-        },
-        {
-          "species": "Rillaboom",
-          "usage": 0.3426
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.2759
+          "usage": 0.4782
         },
         {
           "species": "Basculegion",
-          "usage": 0.2561
+          "usage": 0.3509
+        },
+        {
+          "species": "Rillaboom",
+          "usage": 0.339
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.3128
+        },
+        {
+          "species": "Salamence-Mega",
+          "usage": 0.2427
         },
         {
           "species": "Floette-Eternal-Mega",
-          "usage": 0.1894
+          "usage": 0.2355
+        }
+      ]
+    },
+    "Rillaboom": {
+      "species": "Rillaboom",
+      "usage": 0.3722,
+      "moves": [
+        {
+          "name": "Fake Out",
+          "usage": 0.991
         },
         {
-          "species": "Archaludon",
-          "usage": 0.1881
+          "name": "Grassy Glide",
+          "usage": 0.9893
+        },
+        {
+          "name": "Wood Hammer",
+          "usage": 0.8849
+        },
+        {
+          "name": "High Horsepower",
+          "usage": 0.5691
+        },
+        {
+          "name": "U-turn",
+          "usage": 0.3792
+        },
+        {
+          "name": "Protect",
+          "usage": 0.1258
+        },
+        {
+          "name": "Superpower",
+          "usage": 0.0224
+        },
+        {
+          "name": "Knock Off",
+          "usage": 0.0104
+        }
+      ],
+      "items": [
+        {
+          "name": "Miracle Seed",
+          "usage": 0.6255
+        },
+        {
+          "name": "Life Orb",
+          "usage": 0.2266
+        },
+        {
+          "name": "Occa Berry",
+          "usage": 0.0554
+        },
+        {
+          "name": "Eject Button",
+          "usage": 0.0501
+        },
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.0157
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Grassy Surge",
+          "usage": 0.991
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Incineroar",
+          "usage": 0.5294
+        },
+        {
+          "species": "Raichu-Mega-Y",
+          "usage": 0.4012
+        },
+        {
+          "species": "Sneasler",
+          "usage": 0.3421
+        },
+        {
+          "species": "Gholdengo",
+          "usage": 0.2336
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.2336
+        },
+        {
+          "species": "Floette-Eternal-Mega",
+          "usage": 0.2159
         }
       ]
     },
     "Incineroar": {
       "species": "Incineroar",
-      "usage": 0.3248,
+      "usage": 0.3011,
       "moves": [
         {
           "name": "Fake Out",
-          "usage": 0.9946
+          "usage": 0.9934
         },
         {
           "name": "Parting Shot",
-          "usage": 0.9628
+          "usage": 0.9682
         },
         {
           "name": "Flare Blitz",
-          "usage": 0.9441
+          "usage": 0.9625
         },
         {
           "name": "Darkest Lariat",
-          "usage": 0.4124
+          "usage": 0.3622
         },
         {
           "name": "Throat Chop",
-          "usage": 0.3307
+          "usage": 0.2908
         },
         {
           "name": "Protect",
-          "usage": 0.14
-        },
-        {
-          "name": "Snarl",
-          "usage": 0.0794
+          "usage": 0.1469
         },
         {
           "name": "Helping Hand",
-          "usage": 0.0536
+          "usage": 0.1411
         },
         {
-          "name": "Taunt",
-          "usage": 0.0271
+          "name": "Snarl",
+          "usage": 0.0689
         },
         {
           "name": "Close Combat",
-          "usage": 0.0265
+          "usage": 0.0206
+        },
+        {
+          "name": "Taunt",
+          "usage": 0.0165
         }
       ],
       "items": [
         {
           "name": "Sitrus Berry",
-          "usage": 0.667
+          "usage": 0.6469
         },
         {
           "name": "Chople Berry",
-          "usage": 0.1364
-        },
-        {
-          "name": "Passho Berry",
-          "usage": 0.0596
-        },
-        {
-          "name": "Leftovers",
-          "usage": 0.0399
+          "usage": 0.1399
         },
         {
           "name": "White Herb",
-          "usage": 0.0332
+          "usage": 0.071
+        },
+        {
+          "name": "Passho Berry",
+          "usage": 0.0384
+        },
+        {
+          "name": "Charcoal",
+          "usage": 0.0281
+        },
+        {
+          "name": "Leftovers",
+          "usage": 0.0239
         },
         {
           "name": "Rocky Helmet",
-          "usage": 0.0265
+          "usage": 0.021
         },
         {
           "name": "Life Orb",
-          "usage": 0.0117
+          "usage": 0.014
         }
       ],
       "abilities": [
         {
           "name": "Intimidate",
-          "usage": 0.996
+          "usage": 0.9951
         }
       ],
       "teammates": [
         {
           "species": "Rillaboom",
-          "usage": 0.6017
+          "usage": 0.6543
         },
         {
           "species": "Sneasler",
-          "usage": 0.2938
-        },
-        {
-          "species": "Garchomp-Mega-Z",
-          "usage": 0.2603
-        },
-        {
-          "species": "Raichu-Mega-Y",
-          "usage": 0.2466
+          "usage": 0.3903
         },
         {
           "species": "Floette-Eternal-Mega",
-          "usage": 0.2375
+          "usage": 0.3185
         },
         {
-          "species": "Gholdengo",
-          "usage": 0.2037
+          "species": "Raichu-Mega-Y",
+          "usage": 0.2731
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.222
+        },
+        {
+          "species": "Farigiraf",
+          "usage": 0.205
         }
       ]
     },
     "Kingambit": {
       "species": "Kingambit",
-      "usage": 0.2289,
+      "usage": 0.2976,
       "moves": [
         {
           "name": "Kowtow Cleave",
-          "usage": 0.9905
+          "usage": 0.9958
         },
         {
           "name": "Sucker Punch",
-          "usage": 0.9895
-        },
-        {
-          "name": "Protect",
-          "usage": 0.7004
+          "usage": 0.9892
         },
         {
           "name": "Iron Head",
-          "usage": 0.6158
+          "usage": 0.6336
+        },
+        {
+          "name": "Protect",
+          "usage": 0.6073
         },
         {
           "name": "Low Kick",
-          "usage": 0.3471
+          "usage": 0.4015
         },
         {
           "name": "Swords Dance",
-          "usage": 0.3343
+          "usage": 0.346
         }
       ],
       "items": [
         {
           "name": "Chople Berry",
-          "usage": 0.3286
+          "usage": 0.374
         },
         {
           "name": "Life Orb",
-          "usage": 0.3105
+          "usage": 0.3527
         },
         {
           "name": "Black Glasses",
-          "usage": 0.1693
+          "usage": 0.139
         },
         {
           "name": "Focus Sash",
-          "usage": 0.1279
+          "usage": 0.0839
         },
         {
           "name": "Occa Berry",
-          "usage": 0.0504
+          "usage": 0.0359
         }
       ],
       "abilities": [
         {
           "name": "Defiant",
-          "usage": 0.9938
+          "usage": 0.9937
         }
       ],
       "teammates": [
         {
           "species": "Sneasler",
-          "usage": 0.5873
-        },
-        {
-          "species": "Rillaboom",
-          "usage": 0.3514
+          "usage": 0.6035
         },
         {
           "species": "Basculegion",
-          "usage": 0.3005
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.2644
+          "usage": 0.3819
         },
         {
           "species": "Charizard-Mega-Y",
-          "usage": 0.2544
+          "usage": 0.3581
+        },
+        {
+          "species": "Whimsicott",
+          "usage": 0.3343
         },
         {
           "species": "Garchomp",
-          "usage": 0.2539
+          "usage": 0.3034
+        },
+        {
+          "species": "Rillaboom",
+          "usage": 0.2922
+        }
+      ]
+    },
+    "Basculegion": {
+      "species": "Basculegion",
+      "usage": 0.2196,
+      "moves": [
+        {
+          "name": "Last Respects",
+          "usage": 0.9089
+        },
+        {
+          "name": "Aqua Jet",
+          "usage": 0.8699
+        },
+        {
+          "name": "Wave Crash",
+          "usage": 0.7591
+        },
+        {
+          "name": "Protect",
+          "usage": 0.7427
+        },
+        {
+          "name": "Flip Turn",
+          "usage": 0.2427
+        },
+        {
+          "name": "Liquidation",
+          "usage": 0.1669
+        },
+        {
+          "name": "Shadow Ball",
+          "usage": 0.0764
+        },
+        {
+          "name": "Muddy Water",
+          "usage": 0.0735
+        },
+        {
+          "name": "Ice Beam",
+          "usage": 0.073
+        },
+        {
+          "name": "Soak",
+          "usage": 0.0305
+        }
+      ],
+      "items": [
+        {
+          "name": "Life Orb",
+          "usage": 0.2591
+        },
+        {
+          "name": "Choice Scarf",
+          "usage": 0.241
+        },
+        {
+          "name": "Focus Sash",
+          "usage": 0.2342
+        },
+        {
+          "name": "Mystic Water",
+          "usage": 0.1878
+        },
+        {
+          "name": "Colbur Berry",
+          "usage": 0.0447
+        },
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.0181
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Adaptability",
+          "usage": 0.8988
+        },
+        {
+          "name": "Swift Swim",
+          "usage": 0.1007
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Sneasler",
+          "usage": 0.6001
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.5175
+        },
+        {
+          "species": "Whimsicott",
+          "usage": 0.3484
+        },
+        {
+          "species": "Rillaboom",
+          "usage": 0.3365
+        },
+        {
+          "species": "Charizard-Mega-Y",
+          "usage": 0.3286
+        },
+        {
+          "species": "Floette-Eternal-Mega",
+          "usage": 0.3258
         }
       ]
     },
     "Charizard-Mega-Y": {
       "species": "Charizard-Mega-Y",
-      "usage": 0.1935,
+      "usage": 0.2148,
       "moves": [
         {
           "name": "Protect",
-          "usage": 0.9955
+          "usage": 0.9971
         },
         {
           "name": "Heat Wave",
-          "usage": 0.9904
+          "usage": 0.996
         },
         {
           "name": "Weather Ball",
-          "usage": 0.9634
+          "usage": 0.9491
         },
         {
           "name": "Solar Beam",
-          "usage": 0.4044
+          "usage": 0.579
         },
         {
           "name": "Ancient Power",
-          "usage": 0.3645
+          "usage": 0.3008
         },
         {
           "name": "Hurricane",
-          "usage": 0.2278
+          "usage": 0.1163
+        },
+        {
+          "name": "Air Slash",
+          "usage": 0.0226
         }
       ],
       "items": [
@@ -1132,147 +1248,171 @@
       "abilities": [
         {
           "name": "Blaze",
-          "usage": 0.8459
+          "usage": 0.8248
         },
         {
           "name": "Solar Power",
-          "usage": 0.1046
+          "usage": 0.1319
         },
         {
           "name": "Drought",
-          "usage": 0.0495
+          "usage": 0.0434
         }
       ],
       "teammates": [
         {
           "species": "Garchomp",
-          "usage": 0.5456
-        },
-        {
-          "species": "Venusaur",
-          "usage": 0.432
-        },
-        {
-          "species": "Archaludon",
-          "usage": 0.3077
+          "usage": 0.5645
         },
         {
           "species": "Kingambit",
-          "usage": 0.3009
+          "usage": 0.4962
         },
         {
           "species": "Whimsicott",
-          "usage": 0.2829
+          "usage": 0.4818
         },
         {
-          "species": "Sylveon",
-          "usage": 0.2688
+          "species": "Sneasler",
+          "usage": 0.391
+        },
+        {
+          "species": "Basculegion",
+          "usage": 0.336
+        },
+        {
+          "species": "Venusaur",
+          "usage": 0.262
         }
       ]
     },
-    "Archaludon": {
-      "species": "Archaludon",
-      "usage": 0.19,
+    "Garchomp": {
+      "species": "Garchomp",
+      "usage": 0.1848,
       "moves": [
         {
+          "name": "Dragon Claw",
+          "usage": 0.9288
+        },
+        {
+          "name": "Rock Slide",
+          "usage": 0.8958
+        },
+        {
+          "name": "Earthquake",
+          "usage": 0.7816
+        },
+        {
+          "name": "Stomping Tantrum",
+          "usage": 0.6788
+        },
+        {
           "name": "Protect",
-          "usage": 0.9903
+          "usage": 0.4919
         },
         {
-          "name": "Electro Shot",
-          "usage": 0.9863
+          "name": "Poison Jab",
+          "usage": 0.0437
         },
         {
-          "name": "Dragon Pulse",
-          "usage": 0.8992
+          "name": "Rock Tomb",
+          "usage": 0.0356
         },
         {
-          "name": "Snarl",
-          "usage": 0.4588
-        },
-        {
-          "name": "Flash Cannon",
-          "usage": 0.4519
-        },
-        {
-          "name": "Aura Sphere",
-          "usage": 0.1266
+          "name": "Earth Power",
+          "usage": 0.0182
         },
         {
           "name": "Draco Meteor",
-          "usage": 0.0676
+          "usage": 0.0168
+        },
+        {
+          "name": "Iron Head",
+          "usage": 0.0155
         }
       ],
       "items": [
         {
-          "name": "Leftovers",
-          "usage": 0.9599
+          "name": "Choice Scarf",
+          "usage": 0.4913
         },
         {
-          "name": "Chople Berry",
-          "usage": 0.0109
+          "name": "Life Orb",
+          "usage": 0.4429
+        },
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.0215
+        },
+        {
+          "name": "Haban Berry",
+          "usage": 0.0107
         }
       ],
       "abilities": [
         {
-          "name": "Stamina",
-          "usage": 0.9845
+          "name": "Rough Skin",
+          "usage": 0.9866
+        },
+        {
+          "name": "Sand Veil",
+          "usage": 0.0121
         }
       ],
       "teammates": [
         {
-          "species": "Pelipper",
-          "usage": 0.7537
+          "species": "Charizard-Mega-Y",
+          "usage": 0.6559
         },
         {
-          "species": "Golisopod-Mega",
-          "usage": 0.445
+          "species": "Kingambit",
+          "usage": 0.4886
+        },
+        {
+          "species": "Whimsicott",
+          "usage": 0.4093
         },
         {
           "species": "Sneasler",
-          "usage": 0.3425
+          "usage": 0.3226
         },
         {
-          "species": "Charizard-Mega-Y",
-          "usage": 0.3133
+          "species": "Basculegion",
+          "usage": 0.2426
         },
         {
-          "species": "Grimmsnarl",
-          "usage": 0.311
-        },
-        {
-          "species": "Raichu-Mega-X",
-          "usage": 0.2841
+          "species": "Incineroar",
+          "usage": 0.1976
         }
       ]
     },
     "Raichu-Mega-Y": {
       "species": "Raichu-Mega-Y",
-      "usage": 0.1861,
+      "usage": 0.1831,
       "moves": [
         {
           "name": "Zap Cannon",
-          "usage": 0.9895
+          "usage": 0.9946
         },
         {
           "name": "Focus Blast",
-          "usage": 0.983
+          "usage": 0.9912
         },
         {
           "name": "Protect",
-          "usage": 0.983
+          "usage": 0.9824
         },
         {
           "name": "Fake Out",
-          "usage": 0.8345
+          "usage": 0.8799
         },
         {
           "name": "Encore",
-          "usage": 0.1427
+          "usage": 0.0875
         },
         {
           "name": "Volt Switch",
-          "usage": 0.0129
+          "usage": 0.0251
         }
       ],
       "items": [
@@ -1284,659 +1424,243 @@
       "abilities": [
         {
           "name": "Lightning Rod",
-          "usage": 0.969
+          "usage": 0.9681
         },
         {
           "name": "No Guard",
-          "usage": 0.0146
+          "usage": 0.0231
         }
       ],
       "teammates": [
         {
           "species": "Rillaboom",
-          "usage": 0.7637
+          "usage": 0.8155
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.4491
         },
         {
           "species": "Gholdengo",
-          "usage": 0.431
+          "usage": 0.3969
         },
         {
-          "species": "Incineroar",
-          "usage": 0.4304
-        },
-        {
-          "species": "Volcarona",
-          "usage": 0.2632
+          "species": "Primarina",
+          "usage": 0.2972
         },
         {
           "species": "Arcanine-Hisui",
-          "usage": 0.2567
+          "usage": 0.2965
         },
         {
-          "species": "Sneasler",
-          "usage": 0.2421
-        }
-      ]
-    },
-    "Basculegion": {
-      "species": "Basculegion",
-      "usage": 0.1718,
-      "moves": [
-        {
-          "name": "Last Respects",
-          "usage": 0.8309
-        },
-        {
-          "name": "Wave Crash",
-          "usage": 0.7688
-        },
-        {
-          "name": "Aqua Jet",
-          "usage": 0.7644
-        },
-        {
-          "name": "Protect",
-          "usage": 0.646
-        },
-        {
-          "name": "Flip Turn",
-          "usage": 0.3528
-        },
-        {
-          "name": "Muddy Water",
-          "usage": 0.1431
-        },
-        {
-          "name": "Shadow Ball",
-          "usage": 0.1431
-        },
-        {
-          "name": "Ice Beam",
-          "usage": 0.14
-        },
-        {
-          "name": "Liquidation",
-          "usage": 0.083
-        },
-        {
-          "name": "Soak",
-          "usage": 0.0507
-        }
-      ],
-      "items": [
-        {
-          "name": "Choice Scarf",
-          "usage": 0.3445
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.2369
-        },
-        {
-          "name": "Focus Sash",
-          "usage": 0.2134
-        },
-        {
-          "name": "Mystic Water",
-          "usage": 0.1457
-        },
-        {
-          "name": "Colbur Berry",
-          "usage": 0.0203
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.0203
-        },
-        {
-          "name": "Rindo Berry",
-          "usage": 0.0127
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Adaptability",
-          "usage": 0.8201
-        },
-        {
-          "name": "Swift Swim",
-          "usage": 0.1792
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Sneasler",
-          "usage": 0.5155
-        },
-        {
-          "species": "Kingambit",
-          "usage": 0.4003
-        },
-        {
-          "species": "Rillaboom",
-          "usage": 0.349
-        },
-        {
-          "species": "Whimsicott",
-          "usage": 0.2394
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.235
-        },
-        {
-          "species": "Floette-Eternal-Mega",
-          "usage": 0.2198
-        }
-      ]
-    },
-    "Garchomp": {
-      "species": "Garchomp",
-      "usage": 0.1687,
-      "moves": [
-        {
-          "name": "Dragon Claw",
-          "usage": 0.9407
-        },
-        {
-          "name": "Rock Slide",
-          "usage": 0.9019
-        },
-        {
-          "name": "Earthquake",
-          "usage": 0.7736
-        },
-        {
-          "name": "Stomping Tantrum",
-          "usage": 0.7536
-        },
-        {
-          "name": "Protect",
-          "usage": 0.3865
-        },
-        {
-          "name": "Rock Tomb",
-          "usage": 0.0548
-        },
-        {
-          "name": "Poison Jab",
-          "usage": 0.0497
-        },
-        {
-          "name": "Earth Power",
-          "usage": 0.02
-        },
-        {
-          "name": "Iron Head",
-          "usage": 0.0142
-        },
-        {
-          "name": "Power Gem",
-          "usage": 0.0123
-        }
-      ],
-      "items": [
-        {
-          "name": "Choice Scarf",
-          "usage": 0.5981
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.3226
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.0277
-        },
-        {
-          "name": "Rocky Helmet",
-          "usage": 0.0142
-        },
-        {
-          "name": "Haban Berry",
-          "usage": 0.0116
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Rough Skin",
-          "usage": 0.9819
-        },
-        {
-          "name": "Sand Veil",
-          "usage": 0.0174
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Charizard-Mega-Y",
-          "usage": 0.6258
-        },
-        {
-          "species": "Kingambit",
-          "usage": 0.3445
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.3129
-        },
-        {
-          "species": "Whimsicott",
-          "usage": 0.2916
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.2852
-        },
-        {
-          "species": "Sylveon",
-          "usage": 0.2413
+          "species": "Staraptor-Mega",
+          "usage": 0.2734
         }
       ]
     },
     "Gholdengo": {
       "species": "Gholdengo",
-      "usage": 0.1659,
+      "usage": 0.1578,
       "moves": [
         {
           "name": "Make It Rain",
-          "usage": 0.9993
+          "usage": 0.9976
         },
         {
           "name": "Shadow Ball",
-          "usage": 0.9967
+          "usage": 0.9945
         },
         {
           "name": "Protect",
-          "usage": 0.9731
+          "usage": 0.9709
         },
         {
           "name": "Nasty Plot",
-          "usage": 0.9206
+          "usage": 0.9331
         },
         {
           "name": "Power Gem",
-          "usage": 0.0584
+          "usage": 0.0433
         },
         {
           "name": "Thunderbolt",
-          "usage": 0.0158
+          "usage": 0.0189
+        },
+        {
+          "name": "Trick",
+          "usage": 0.0134
         }
       ],
       "items": [
         {
           "name": "Life Orb",
-          "usage": 0.897
+          "usage": 0.9197
         },
         {
           "name": "Choice Scarf",
-          "usage": 0.0217
-        },
-        {
-          "name": "Grassy Seed",
-          "usage": 0.0164
-        },
-        {
-          "name": "Leftovers",
-          "usage": 0.0151
+          "usage": 0.0228
         }
       ],
       "abilities": [
         {
           "name": "Good as Gold",
-          "usage": 0.9987
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Rillaboom",
-          "usage": 0.727
-        },
-        {
-          "species": "Raichu-Mega-Y",
-          "usage": 0.4836
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.399
-        },
-        {
-          "species": "Staraptor-Mega",
-          "usage": 0.3064
-        },
-        {
-          "species": "Garchomp-Mega-Z",
-          "usage": 0.2566
-        },
-        {
-          "species": "Arcanine-Hisui",
-          "usage": 0.2133
-        }
-      ]
-    },
-    "Pelipper": {
-      "species": "Pelipper",
-      "usage": 0.1595,
-      "moves": [
-        {
-          "name": "Hurricane",
-          "usage": 0.9823
-        },
-        {
-          "name": "Weather Ball",
-          "usage": 0.9434
-        },
-        {
-          "name": "Wide Guard",
-          "usage": 0.7442
-        },
-        {
-          "name": "Tailwind",
-          "usage": 0.6228
-        },
-        {
-          "name": "Helping Hand",
-          "usage": 0.3036
-        },
-        {
-          "name": "Protect",
-          "usage": 0.2422
-        },
-        {
-          "name": "Muddy Water",
-          "usage": 0.0668
-        },
-        {
-          "name": "Ice Beam",
-          "usage": 0.0416
-        },
-        {
-          "name": "Icy Wind",
-          "usage": 0.0116
-        },
-        {
-          "name": "Rain Dance",
-          "usage": 0.0109
-        }
-      ],
-      "items": [
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.3793
-        },
-        {
-          "name": "Damp Rock",
-          "usage": 0.3056
-        },
-        {
-          "name": "Focus Sash",
-          "usage": 0.2156
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.0389
-        },
-        {
-          "name": "Choice Scarf",
-          "usage": 0.0232
-        },
-        {
-          "name": "Bright Powder",
-          "usage": 0.0136
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Drizzle",
-          "usage": 0.9905
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Archaludon",
-          "usage": 0.8977
-        },
-        {
-          "species": "Golisopod-Mega",
-          "usage": 0.4768
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.3997
-        },
-        {
-          "species": "Grimmsnarl",
-          "usage": 0.3056
-        },
-        {
-          "species": "Charizard-Mega-Y",
-          "usage": 0.2981
-        },
-        {
-          "species": "Raichu-Mega-X",
-          "usage": 0.2674
-        }
-      ]
-    },
-    "Garchomp-Mega-Z": {
-      "species": "Garchomp-Mega-Z",
-      "usage": 0.1514,
-      "moves": [
-        {
-          "name": "Protect",
-          "usage": 0.9935
-        },
-        {
-          "name": "Power Gem",
-          "usage": 0.9166
-        },
-        {
-          "name": "Earth Power",
-          "usage": 0.8871
-        },
-        {
-          "name": "Dragon Pulse",
-          "usage": 0.5636
-        },
-        {
-          "name": "Draco Meteor",
-          "usage": 0.4306
-        },
-        {
-          "name": "Flamethrower",
-          "usage": 0.1337
-        },
-        {
-          "name": "Stomping Tantrum",
-          "usage": 0.0137
-        },
-        {
-          "name": "Rock Slide",
-          "usage": 0.0129
-        },
-        {
-          "name": "Substitute",
-          "usage": 0.0115
-        }
-      ],
-      "items": [
-        {
-          "name": "Garchompite Z",
           "usage": 1
         }
       ],
-      "abilities": [
-        {
-          "name": "Rough Skin",
-          "usage": 0.9612
-        },
-        {
-          "name": "Levitate",
-          "usage": 0.0216
-        },
-        {
-          "name": "Sand Veil",
-          "usage": 0.0144
-        }
-      ],
       "teammates": [
         {
-          "species": "Incineroar",
-          "usage": 0.5586
+          "species": "Staraptor-Mega",
+          "usage": 0.5575
         },
         {
           "species": "Rillaboom",
-          "usage": 0.5406
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.3206
-        },
-        {
-          "species": "Volcarona",
-          "usage": 0.2948
-        },
-        {
-          "species": "Gholdengo",
-          "usage": 0.2811
+          "usage": 0.5512
         },
         {
           "species": "Raichu-Mega-Y",
-          "usage": 0.2502
+          "usage": 0.4606
+        },
+        {
+          "species": "Milotic",
+          "usage": 0.3772
+        },
+        {
+          "species": "Tyranitar-Mega",
+          "usage": 0.3173
+        },
+        {
+          "species": "Excadrill",
+          "usage": 0.3095
         }
       ]
     },
-    "Farigiraf": {
-      "species": "Farigiraf",
-      "usage": 0.1381,
+    "Whimsicott": {
+      "species": "Whimsicott",
+      "usage": 0.1547,
       "moves": [
         {
-          "name": "Trick Room",
-          "usage": 0.9795
+          "name": "Tailwind",
+          "usage": 0.9944
         },
         {
-          "name": "Helping Hand",
-          "usage": 0.6982
+          "name": "Moonblast",
+          "usage": 0.9759
         },
         {
-          "name": "Psychic",
-          "usage": 0.6887
+          "name": "Encore",
+          "usage": 0.8386
         },
         {
           "name": "Protect",
-          "usage": 0.6265
+          "usage": 0.7623
         },
         {
-          "name": "Thunderbolt",
-          "usage": 0.3499
+          "name": "Charm",
+          "usage": 0.1558
         },
         {
-          "name": "Expanding Force",
-          "usage": 0.1568
+          "name": "Sunny Day",
+          "usage": 0.0819
         },
         {
-          "name": "Twin Beam",
-          "usage": 0.0946
+          "name": "Fake Tears",
+          "usage": 0.0321
         },
         {
-          "name": "Hyper Voice",
-          "usage": 0.0898
+          "name": "Light Screen",
+          "usage": 0.0265
         },
         {
-          "name": "Imprison",
-          "usage": 0.082
+          "name": "Energy Ball",
+          "usage": 0.0169
         },
         {
-          "name": "Rain Dance",
-          "usage": 0.0323
+          "name": "Trick Room",
+          "usage": 0.0161
         }
       ],
       "items": [
         {
-          "name": "Sitrus Berry",
-          "usage": 0.7928
+          "name": "Focus Sash",
+          "usage": 0.8594
         },
         {
-          "name": "Colbur Berry",
-          "usage": 0.1158
+          "name": "Occa Berry",
+          "usage": 0.0634
         },
         {
-          "name": "Grassy Seed",
-          "usage": 0.0355
+          "name": "Fairy Feather",
+          "usage": 0.045
         },
         {
           "name": "Mental Herb",
-          "usage": 0.0134
-        },
-        {
-          "name": "Rocky Helmet",
-          "usage": 0.0126
-        },
-        {
-          "name": "Psychic Seed",
-          "usage": 0.0102
+          "usage": 0.0112
         }
       ],
       "abilities": [
         {
-          "name": "Armor Tail",
-          "usage": 0.9929
+          "name": "Prankster",
+          "usage": 0.9847
+        },
+        {
+          "name": "Chlorophyll",
+          "usage": 0.0128
         }
       ],
       "teammates": [
         {
-          "species": "Incineroar",
-          "usage": 0.4121
-        },
-        {
-          "species": "Sylveon",
-          "usage": 0.4114
-        },
-        {
           "species": "Charizard-Mega-Y",
-          "usage": 0.3168
-        },
-        {
-          "species": "Rillaboom",
-          "usage": 0.2734
+          "usage": 0.6691
         },
         {
           "species": "Kingambit",
-          "usage": 0.2411
+          "usage": 0.6434
         },
         {
-          "species": "Garchomp-Mega-Z",
-          "usage": 0.2262
+          "species": "Basculegion",
+          "usage": 0.4948
+        },
+        {
+          "species": "Garchomp",
+          "usage": 0.4892
+        },
+        {
+          "species": "Sneasler",
+          "usage": 0.4763
+        },
+        {
+          "species": "Salamence-Mega",
+          "usage": 0.2072
         }
       ]
     },
     "Floette-Eternal-Mega": {
       "species": "Floette-Eternal-Mega",
-      "usage": 0.1198,
+      "usage": 0.1452,
       "moves": [
         {
           "name": "Protect",
-          "usage": 0.9936
+          "usage": 1
         },
         {
           "name": "Dazzling Gleam",
-          "usage": 0.9609
+          "usage": 0.8546
         },
         {
           "name": "Calm Mind",
-          "usage": 0.7956
+          "usage": 0.7622
         },
         {
           "name": "Moonblast",
-          "usage": 0.6549
+          "usage": 0.7554
         },
         {
           "name": "Draining Kiss",
-          "usage": 0.3579
+          "usage": 0.3781
         },
         {
           "name": "Light of Ruin",
-          "usage": 0.2207
+          "usage": 0.2327
         }
       ],
       "items": [
@@ -1948,687 +1672,263 @@
       "abilities": [
         {
           "name": "Flower Veil",
-          "usage": 0.9573
+          "usage": 0.9632
         },
         {
           "name": "Fairy Aura",
-          "usage": 0.0345
+          "usage": 0.0282
         }
       ],
       "teammates": [
         {
           "species": "Incineroar",
-          "usage": 0.644
-        },
-        {
-          "species": "Rillaboom",
-          "usage": 0.5749
+          "usage": 0.6604
         },
         {
           "species": "Sneasler",
-          "usage": 0.5468
+          "usage": 0.6091
         },
         {
-          "species": "Kingambit",
-          "usage": 0.4151
+          "species": "Rillaboom",
+          "usage": 0.5535
         },
         {
           "species": "Basculegion",
-          "usage": 0.3152
+          "usage": 0.4927
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.4713
         },
         {
           "species": "Garchomp",
-          "usage": 0.2071
+          "usage": 0.2241
         }
       ]
     },
-    "Golisopod-Mega": {
-      "species": "Golisopod-Mega",
-      "usage": 0.1187,
+    "Archaludon": {
+      "species": "Archaludon",
+      "usage": 0.1393,
       "moves": [
         {
-          "name": "Leech Life",
-          "usage": 0.9936
+          "name": "Electro Shot",
+          "usage": 0.9884
         },
         {
           "name": "Protect",
-          "usage": 0.9193
+          "usage": 0.9839
         },
         {
-          "name": "Iron Head",
-          "usage": 0.8928
+          "name": "Dragon Pulse",
+          "usage": 0.8742
         },
         {
-          "name": "Sucker Punch",
-          "usage": 0.6013
+          "name": "Snarl",
+          "usage": 0.529
         },
         {
-          "name": "Drill Run",
-          "usage": 0.2044
+          "name": "Flash Cannon",
+          "usage": 0.3854
         },
         {
-          "name": "Swords Dance",
-          "usage": 0.198
+          "name": "Aura Sphere",
+          "usage": 0.1053
         },
         {
-          "name": "Liquidation",
-          "usage": 0.077
+          "name": "Draco Meteor",
+          "usage": 0.0963
         },
         {
-          "name": "Close Combat",
-          "usage": 0.0257
-        },
-        {
-          "name": "Rock Slide",
-          "usage": 0.0183
-        },
-        {
-          "name": "First Impression",
-          "usage": 0.0174
+          "name": "Roar",
+          "usage": 0.0125
         }
       ],
       "items": [
         {
-          "name": "Golisopite",
-          "usage": 1
+          "name": "Leftovers",
+          "usage": 0.9616
+        },
+        {
+          "name": "Chople Berry",
+          "usage": 0.0107
         }
       ],
       "abilities": [
         {
-          "name": "Emergency Exit",
-          "usage": 0.9597
+          "name": "Stamina",
+          "usage": 0.9715
         },
         {
-          "name": "Tough Claws",
-          "usage": 0.0394
+          "name": "Sturdy",
+          "usage": 0.017
         }
       ],
       "teammates": [
         {
-          "species": "Archaludon",
-          "usage": 0.7122
+          "species": "Pelipper",
+          "usage": 0.7743
         },
         {
-          "species": "Pelipper",
-          "usage": 0.6407
+          "species": "Golisopod-Mega",
+          "usage": 0.3952
         },
         {
           "species": "Sneasler",
-          "usage": 0.5142
+          "usage": 0.3827
+        },
+        {
+          "species": "Grimmsnarl",
+          "usage": 0.2899
         },
         {
           "species": "Raichu-Mega-X",
-          "usage": 0.3098
-        },
-        {
-          "species": "Basculegion",
-          "usage": 0.2695
-        },
-        {
-          "species": "Farigiraf",
-          "usage": 0.209
-        }
-      ]
-    },
-    "Sylveon": {
-      "species": "Sylveon",
-      "usage": 0.1093,
-      "moves": [
-        {
-          "name": "Hyper Voice",
-          "usage": 0.995
-        },
-        {
-          "name": "Detect",
-          "usage": 0.6813
-        },
-        {
-          "name": "Quick Attack",
-          "usage": 0.5588
-        },
-        {
-          "name": "Hyper Beam",
-          "usage": 0.5349
-        },
-        {
-          "name": "Yawn",
-          "usage": 0.3954
-        },
-        {
-          "name": "Protect",
-          "usage": 0.3157
-        },
-        {
-          "name": "Moonblast",
-          "usage": 0.2769
-        },
-        {
-          "name": "Calm Mind",
-          "usage": 0.1385
-        },
-        {
-          "name": "Mystical Fire",
-          "usage": 0.0379
-        },
-        {
-          "name": "Round",
-          "usage": 0.0159
-        }
-      ],
-      "items": [
-        {
-          "name": "Fairy Feather",
-          "usage": 0.9522
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.0369
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Pixilate",
-          "usage": 0.991
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Incineroar",
-          "usage": 0.5309
-        },
-        {
-          "species": "Farigiraf",
-          "usage": 0.5199
+          "usage": 0.2667
         },
         {
           "species": "Charizard-Mega-Y",
-          "usage": 0.4761
-        },
-        {
-          "species": "Garchomp",
-          "usage": 0.3725
-        },
-        {
-          "species": "Rillaboom",
-          "usage": 0.3287
-        },
-        {
-          "species": "Venusaur",
-          "usage": 0.262
+          "usage": 0.2614
         }
       ]
     },
-    "Volcarona": {
-      "species": "Volcarona",
-      "usage": 0.1036,
-      "moves": [
-        {
-          "name": "Struggle Bug",
-          "usage": 0.6229
-        },
-        {
-          "name": "Rage Powder",
-          "usage": 0.583
-        },
-        {
-          "name": "Protect",
-          "usage": 0.5651
-        },
-        {
-          "name": "Overheat",
-          "usage": 0.4706
-        },
-        {
-          "name": "Tailwind",
-          "usage": 0.4517
-        },
-        {
-          "name": "Quiver Dance",
-          "usage": 0.4223
-        },
-        {
-          "name": "Heat Wave",
-          "usage": 0.3561
-        },
-        {
-          "name": "Giga Drain",
-          "usage": 0.2385
-        },
-        {
-          "name": "Fiery Dance",
-          "usage": 0.1229
-        },
-        {
-          "name": "Bug Buzz",
-          "usage": 0.0819
-        }
-      ],
-      "items": [
-        {
-          "name": "Rocky Helmet",
-          "usage": 0.4023
-        },
-        {
-          "name": "Grassy Seed",
-          "usage": 0.292
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.0872
-        },
-        {
-          "name": "Charti Berry",
-          "usage": 0.0798
-        },
-        {
-          "name": "Leftovers",
-          "usage": 0.0777
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.0137
-        },
-        {
-          "name": "Electric Seed",
-          "usage": 0.0126
-        },
-        {
-          "name": "Focus Sash",
-          "usage": 0.0116
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Flame Body",
-          "usage": 0.9948
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Rillaboom",
-          "usage": 0.7458
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.5273
-        },
-        {
-          "species": "Raichu-Mega-Y",
-          "usage": 0.4727
-        },
-        {
-          "species": "Garchomp-Mega-Z",
-          "usage": 0.4307
-        },
-        {
-          "species": "Gholdengo",
-          "usage": 0.2973
-        },
-        {
-          "species": "Basculegion",
-          "usage": 0.25
-        }
-      ]
-    },
-    "Indeedee": {
-      "species": "Indeedee",
-      "usage": 0.1024,
+    "Farigiraf": {
+      "species": "Farigiraf",
+      "usage": 0.1381,
       "moves": [
         {
           "name": "Trick Room",
-          "usage": 0.6429
-        },
-        {
-          "name": "Expanding Force",
-          "usage": 0.5037
-        },
-        {
-          "name": "Follow Me",
-          "usage": 0.4888
-        },
-        {
-          "name": "Helping Hand",
-          "usage": 0.4506
+          "usage": 0.9829
         },
         {
           "name": "Psychic",
-          "usage": 0.3868
+          "usage": 0.7365
+        },
+        {
+          "name": "Helping Hand",
+          "usage": 0.7113
         },
         {
           "name": "Protect",
-          "usage": 0.3613
+          "usage": 0.6439
         },
         {
-          "name": "Mystical Fire",
-          "usage": 0.2572
+          "name": "Thunderbolt",
+          "usage": 0.3624
+        },
+        {
+          "name": "Expanding Force",
+          "usage": 0.1142
         },
         {
           "name": "Imprison",
-          "usage": 0.2434
+          "usage": 0.0782
         },
         {
-          "name": "Trick",
-          "usage": 0.237
+          "name": "Twin Beam",
+          "usage": 0.0773
         },
         {
           "name": "Hyper Voice",
-          "usage": 0.0924
+          "usage": 0.0737
+        },
+        {
+          "name": "Psychic Noise",
+          "usage": 0.0432
         }
       ],
       "items": [
         {
-          "name": "Choice Scarf",
-          "usage": 0.2625
-        },
-        {
-          "name": "Rocky Helmet",
-          "usage": 0.2359
-        },
-        {
-          "name": "Focus Sash",
-          "usage": 0.2125
+          "name": "Sitrus Berry",
+          "usage": 0.8175
         },
         {
           "name": "Colbur Berry",
-          "usage": 0.1116
+          "usage": 0.0935
         },
         {
-          "name": "Psychic Seed",
-          "usage": 0.0893
+          "name": "Grassy Seed",
+          "usage": 0.0396
         },
         {
-          "name": "Sitrus Berry",
-          "usage": 0.0627
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.0117
+          "name": "Mental Herb",
+          "usage": 0.0153
         }
       ],
       "abilities": [
         {
-          "name": "Psychic Surge",
-          "usage": 0.9873
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Sneasler",
-          "usage": 0.492
-        },
-        {
-          "species": "Gardevoir-Mega",
-          "usage": 0.2072
-        },
-        {
-          "species": "Charizard-Mega-Y",
-          "usage": 0.2051
-        },
-        {
-          "species": "Tyranitar-Mega",
-          "usage": 0.1955
-        },
-        {
-          "species": "Garchomp",
-          "usage": 0.1849
-        },
-        {
-          "species": "Excadrill",
-          "usage": 0.1785
-        }
-      ]
-    },
-    "Whimsicott": {
-      "species": "Whimsicott",
-      "usage": 0.1004,
-      "moves": [
-        {
-          "name": "Tailwind",
+          "name": "Armor Tail",
           "usage": 0.9946
-        },
-        {
-          "name": "Moonblast",
-          "usage": 0.9621
-        },
-        {
-          "name": "Encore",
-          "usage": 0.7736
-        },
-        {
-          "name": "Protect",
-          "usage": 0.7259
-        },
-        {
-          "name": "Charm",
-          "usage": 0.1679
-        },
-        {
-          "name": "Sunny Day",
-          "usage": 0.1473
-        },
-        {
-          "name": "Fake Tears",
-          "usage": 0.0401
-        },
-        {
-          "name": "Dazzling Gleam",
-          "usage": 0.0217
-        },
-        {
-          "name": "Light Screen",
-          "usage": 0.0217
-        },
-        {
-          "name": "Endeavor",
-          "usage": 0.0195
-        }
-      ],
-      "items": [
-        {
-          "name": "Focus Sash",
-          "usage": 0.7963
-        },
-        {
-          "name": "Occa Berry",
-          "usage": 0.0878
-        },
-        {
-          "name": "Fairy Feather",
-          "usage": 0.0509
-        },
-        {
-          "name": "Babiri Berry",
-          "usage": 0.0249
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.0141
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Prankster",
-          "usage": 0.9957
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Charizard-Mega-Y",
-          "usage": 0.545
-        },
-        {
-          "species": "Garchomp",
-          "usage": 0.4897
-        },
-        {
-          "species": "Kingambit",
-          "usage": 0.4345
-        },
-        {
-          "species": "Basculegion",
-          "usage": 0.4095
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.3738
-        },
-        {
-          "species": "Staraptor-Mega",
-          "usage": 0.1798
-        }
-      ]
-    },
-    "Sinistcha": {
-      "species": "Sinistcha",
-      "usage": 0.0958,
-      "moves": [
-        {
-          "name": "Matcha Gotcha",
-          "usage": 0.9784
-        },
-        {
-          "name": "Rage Powder",
-          "usage": 0.9761
-        },
-        {
-          "name": "Protect",
-          "usage": 0.7352
-        },
-        {
-          "name": "Trick Room",
-          "usage": 0.6739
-        },
-        {
-          "name": "Life Dew",
-          "usage": 0.2705
-        },
-        {
-          "name": "Strength Sap",
-          "usage": 0.1625
-        },
-        {
-          "name": "Shadow Ball",
-          "usage": 0.1375
-        },
-        {
-          "name": "Imprison",
-          "usage": 0.0171
-        },
-        {
-          "name": "Trick-or-Treat",
-          "usage": 0.0136
-        }
-      ],
-      "items": [
-        {
-          "name": "Colbur Berry",
-          "usage": 0.2909
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.175
-        },
-        {
-          "name": "Kasib Berry",
-          "usage": 0.1705
-        },
-        {
-          "name": "Occa Berry",
-          "usage": 0.1432
-        },
-        {
-          "name": "Rocky Helmet",
-          "usage": 0.1318
-        },
-        {
-          "name": "Eject Button",
-          "usage": 0.025
-        },
-        {
-          "name": "Coba Berry",
-          "usage": 0.0205
-        },
-        {
-          "name": "Leftovers",
-          "usage": 0.0182
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Hospitality",
-          "usage": 0.9921
         }
       ],
       "teammates": [
         {
           "species": "Incineroar",
-          "usage": 0.3875
+          "usage": 0.4469
         },
         {
-          "species": "Delphox-Mega",
-          "usage": 0.3591
+          "species": "Sylveon",
+          "usage": 0.4317
         },
         {
-          "species": "Sneasler",
-          "usage": 0.3091
+          "species": "Rillaboom",
+          "usage": 0.3624
         },
         {
-          "species": "Kingambit",
-          "usage": 0.3011
+          "species": "Camerupt-Mega",
+          "usage": 0.295
         },
         {
-          "species": "Tyranitar-Mega",
-          "usage": 0.2648
+          "species": "Charizard-Mega-Y",
+          "usage": 0.2671
         },
         {
-          "species": "Floette-Eternal-Mega",
-          "usage": 0.2364
+          "species": "Raichu-Mega-Y",
+          "usage": 0.2608
         }
       ]
     },
     "Salamence-Mega": {
       "species": "Salamence-Mega",
-      "usage": 0.0912,
+      "usage": 0.1355,
       "moves": [
         {
           "name": "Protect",
-          "usage": 0.9785
+          "usage": 0.9927
         },
         {
           "name": "Hyper Voice",
-          "usage": 0.9487
-        },
-        {
-          "name": "Tailwind",
-          "usage": 0.7148
+          "usage": 0.9743
         },
         {
           "name": "Draco Meteor",
-          "usage": 0.6551
+          "usage": 0.8277
+        },
+        {
+          "name": "Tailwind",
+          "usage": 0.6691
         },
         {
           "name": "Flamethrower",
-          "usage": 0.3986
-        },
-        {
-          "name": "Double-Edge",
-          "usage": 0.0991
+          "usage": 0.3456
         },
         {
           "name": "Dragon Pulse",
-          "usage": 0.0979
+          "usage": 0.0614
+        },
+        {
+          "name": "Double-Edge",
+          "usage": 0.0523
+        },
+        {
+          "name": "Fire Blast",
+          "usage": 0.0165
         },
         {
           "name": "Dragon Claw",
-          "usage": 0.0203
+          "usage": 0.0165
         },
         {
           "name": "Heat Wave",
-          "usage": 0.0179
-        },
-        {
-          "name": "Dragon Dance",
-          "usage": 0.0179
+          "usage": 0.0138
         }
       ],
       "items": [
@@ -2640,131 +1940,43 @@
       "abilities": [
         {
           "name": "Intimidate",
-          "usage": 0.9642
+          "usage": 0.978
         },
         {
           "name": "Aerilate",
-          "usage": 0.0239
+          "usage": 0.0183
         }
       ],
       "teammates": [
         {
-          "species": "Rillaboom",
-          "usage": 0.5823
-        },
-        {
           "species": "Sneasler",
-          "usage": 0.5215
+          "usage": 0.6728
         },
         {
-          "species": "Gholdengo",
-          "usage": 0.2936
+          "species": "Rillaboom",
+          "usage": 0.5289
+        },
+        {
+          "species": "Basculegion",
+          "usage": 0.4986
         },
         {
           "species": "Kingambit",
-          "usage": 0.29
-        },
-        {
-          "species": "Excadrill",
-          "usage": 0.2888
-        },
-        {
-          "species": "Tyranitar-Mega",
-          "usage": 0.2864
-        }
-      ]
-    },
-    "Venusaur": {
-      "species": "Venusaur",
-      "usage": 0.0899,
-      "moves": [
-        {
-          "name": "Sludge Bomb",
-          "usage": 0.9843
-        },
-        {
-          "name": "Protect",
-          "usage": 0.9661
-        },
-        {
-          "name": "Sleep Powder",
-          "usage": 0.7857
-        },
-        {
-          "name": "Leaf Storm",
-          "usage": 0.7349
-        },
-        {
-          "name": "Earth Power",
-          "usage": 0.368
-        },
-        {
-          "name": "Energy Ball",
-          "usage": 0.0521
-        },
-        {
-          "name": "Giga Drain",
-          "usage": 0.046
-        },
-        {
-          "name": "Solar Beam",
-          "usage": 0.0291
-        },
-        {
-          "name": "Weather Ball",
-          "usage": 0.0157
-        }
-      ],
-      "items": [
-        {
-          "name": "Focus Sash",
-          "usage": 0.7082
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.23
-        },
-        {
-          "name": "Wide Lens",
-          "usage": 0.0387
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Chlorophyll",
-          "usage": 0.9891
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Charizard-Mega-Y",
-          "usage": 0.9298
-        },
-        {
-          "species": "Archaludon",
-          "usage": 0.4915
-        },
-        {
-          "species": "Garchomp",
-          "usage": 0.4516
-        },
-        {
-          "species": "Grimmsnarl",
-          "usage": 0.4274
-        },
-        {
-          "species": "Pelipper",
-          "usage": 0.391
+          "usage": 0.4207
         },
         {
           "species": "Incineroar",
-          "usage": 0.3269
+          "usage": 0.2603
+        },
+        {
+          "species": "Whimsicott",
+          "usage": 0.2365
         }
       ]
     },
     "Staraptor-Mega": {
       "species": "Staraptor-Mega",
-      "usage": 0.0895,
+      "usage": 0.1349,
       "moves": [
         {
           "name": "Close Combat",
@@ -2772,27 +1984,23 @@
         },
         {
           "name": "Protect",
-          "usage": 0.9927
+          "usage": 0.9963
         },
         {
           "name": "Brave Bird",
-          "usage": 0.9477
+          "usage": 0.965
         },
         {
           "name": "Tailwind",
-          "usage": 0.6837
+          "usage": 0.7597
         },
         {
           "name": "Roost",
-          "usage": 0.3054
+          "usage": 0.2311
         },
         {
           "name": "Dual Wingbeat",
-          "usage": 0.0462
-        },
-        {
-          "name": "Blaze Kick",
-          "usage": 0.0122
+          "usage": 0.0332
         }
       ],
       "items": [
@@ -2804,175 +2012,483 @@
       "abilities": [
         {
           "name": "Intimidate",
-          "usage": 0.9526
-        },
-        {
-          "name": "Reckless",
-          "usage": 0.0304
+          "usage": 0.9742
         },
         {
           "name": "Contrary",
-          "usage": 0.017
+          "usage": 0.0203
         }
       ],
       "teammates": [
         {
           "species": "Gholdengo",
-          "usage": 0.5681
+          "usage": 0.6519
         },
         {
           "species": "Rillaboom",
-          "usage": 0.4526
+          "usage": 0.3941
         },
         {
           "species": "Raichu-Mega-Y",
-          "usage": 0.438
-        },
-        {
-          "species": "Arcanine-Hisui",
-          "usage": 0.3054
-        },
-        {
-          "species": "Primarina",
-          "usage": 0.2579
+          "usage": 0.3711
         },
         {
           "species": "Milotic",
-          "usage": 0.2336
+          "usage": 0.3683
+        },
+        {
+          "species": "Arcanine-Hisui",
+          "usage": 0.3195
+        },
+        {
+          "species": "Sinistcha",
+          "usage": 0.3195
         }
       ]
     },
-    "Grimmsnarl": {
-      "species": "Grimmsnarl",
-      "usage": 0.0824,
+    "Pelipper": {
+      "species": "Pelipper",
+      "usage": 0.1227,
       "moves": [
         {
-          "name": "Light Screen",
-          "usage": 0.9564
+          "name": "Hurricane",
+          "usage": 0.9899
         },
         {
-          "name": "Reflect",
-          "usage": 0.9524
+          "name": "Weather Ball",
+          "usage": 0.9453
         },
         {
-          "name": "Spirit Break",
-          "usage": 0.9326
+          "name": "Wide Guard",
+          "usage": 0.7875
         },
         {
-          "name": "Parting Shot",
-          "usage": 0.9128
+          "name": "Tailwind",
+          "usage": 0.6154
         },
         {
-          "name": "Fake Out",
-          "usage": 0.0674
+          "name": "Helping Hand",
+          "usage": 0.2875
         },
         {
-          "name": "Foul Play",
-          "usage": 0.0291
+          "name": "Protect",
+          "usage": 0.2257
         },
         {
-          "name": "Trick-or-Treat",
-          "usage": 0.0264
+          "name": "Muddy Water",
+          "usage": 0.0476
         },
         {
-          "name": "Scary Face",
-          "usage": 0.0211
+          "name": "Ice Beam",
+          "usage": 0.0334
         },
         {
-          "name": "Sucker Punch",
-          "usage": 0.0159
+          "name": "Rain Dance",
+          "usage": 0.0132
         },
         {
-          "name": "Fake Tears",
-          "usage": 0.0145
+          "name": "Icy Wind",
+          "usage": 0.0122
         }
       ],
       "items": [
         {
-          "name": "Light Clay",
-          "usage": 0.9538
+          "name": "Sitrus Berry",
+          "usage": 0.333
         },
         {
-          "name": "Sitrus Berry",
-          "usage": 0.0198
+          "name": "Damp Rock",
+          "usage": 0.3249
+        },
+        {
+          "name": "Focus Sash",
+          "usage": 0.2632
+        },
+        {
+          "name": "Choice Scarf",
+          "usage": 0.0213
+        },
+        {
+          "name": "Life Orb",
+          "usage": 0.0192
+        },
+        {
+          "name": "Bright Powder",
+          "usage": 0.0132
         }
       ],
       "abilities": [
         {
-          "name": "Prankster",
-          "usage": 0.9974
+          "name": "Drizzle",
+          "usage": 0.9929
         }
       ],
       "teammates": [
         {
           "species": "Archaludon",
-          "usage": 0.7173
+          "usage": 0.8785
+        },
+        {
+          "species": "Sneasler",
+          "usage": 0.413
+        },
+        {
+          "species": "Golisopod-Mega",
+          "usage": 0.4079
+        },
+        {
+          "species": "Grimmsnarl",
+          "usage": 0.2885
+        },
+        {
+          "species": "Raichu-Mega-X",
+          "usage": 0.2804
         },
         {
           "species": "Charizard-Mega-Y",
-          "usage": 0.5958
+          "usage": 0.2642
+        }
+      ]
+    },
+    "Sinistcha": {
+      "species": "Sinistcha",
+      "usage": 0.1112,
+      "moves": [
+        {
+          "name": "Rage Powder",
+          "usage": 0.9844
         },
         {
-          "species": "Pelipper",
-          "usage": 0.5918
+          "name": "Matcha Gotcha",
+          "usage": 0.9788
         },
         {
-          "species": "Venusaur",
-          "usage": 0.4663
+          "name": "Protect",
+          "usage": 0.8179
         },
         {
-          "species": "Garchomp-Mega-Z",
-          "usage": 0.2484
+          "name": "Trick Room",
+          "usage": 0.5173
+        },
+        {
+          "name": "Strength Sap",
+          "usage": 0.381
+        },
+        {
+          "name": "Life Dew",
+          "usage": 0.2034
+        },
+        {
+          "name": "Shadow Ball",
+          "usage": 0.0872
+        }
+      ],
+      "items": [
+        {
+          "name": "Rocky Helmet",
+          "usage": 0.3464
+        },
+        {
+          "name": "Colbur Berry",
+          "usage": 0.2335
+        },
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.1251
+        },
+        {
+          "name": "Occa Berry",
+          "usage": 0.1229
+        },
+        {
+          "name": "Kasib Berry",
+          "usage": 0.0804
+        },
+        {
+          "name": "Coba Berry",
+          "usage": 0.0279
+        },
+        {
+          "name": "Eject Button",
+          "usage": 0.0201
+        },
+        {
+          "name": "Leftovers",
+          "usage": 0.019
+        },
+        {
+          "name": "Focus Sash",
+          "usage": 0.0112
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Hospitality",
+          "usage": 0.9967
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Tyranitar-Mega",
+          "usage": 0.4536
+        },
+        {
+          "species": "Excadrill",
+          "usage": 0.4168
+        },
+        {
+          "species": "Staraptor-Mega",
+          "usage": 0.3877
+        },
+        {
+          "species": "Gholdengo",
+          "usage": 0.3877
+        },
+        {
+          "species": "Milotic",
+          "usage": 0.3721
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.3318
+        }
+      ]
+    },
+    "Milotic": {
+      "species": "Milotic",
+      "usage": 0.1084,
+      "moves": [
+        {
+          "name": "Protect",
+          "usage": 0.8362
+        },
+        {
+          "name": "Scald",
+          "usage": 0.7068
+        },
+        {
+          "name": "Ice Beam",
+          "usage": 0.6564
+        },
+        {
+          "name": "Icy Wind",
+          "usage": 0.6174
+        },
+        {
+          "name": "Muddy Water",
+          "usage": 0.2978
+        },
+        {
+          "name": "Coil",
+          "usage": 0.2806
+        },
+        {
+          "name": "Hypnosis",
+          "usage": 0.2738
+        },
+        {
+          "name": "Recover",
+          "usage": 0.1638
+        },
+        {
+          "name": "Life Dew",
+          "usage": 0.0642
+        },
+        {
+          "name": "Haze",
+          "usage": 0.0275
+        }
+      ],
+      "items": [
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.4891
+        },
+        {
+          "name": "Leftovers",
+          "usage": 0.4066
+        },
+        {
+          "name": "Psychic Seed",
+          "usage": 0.0286
+        },
+        {
+          "name": "Grassy Seed",
+          "usage": 0.0264
+        },
+        {
+          "name": "Rindo Berry",
+          "usage": 0.024
+        },
+        {
+          "name": "Mystic Water",
+          "usage": 0.0138
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Competitive",
+          "usage": 0.9794
+        },
+        {
+          "name": "Marvel Scale",
+          "usage": 0.0126
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Gholdengo",
+          "usage": 0.5487
+        },
+        {
+          "species": "Tyranitar-Mega",
+          "usage": 0.4926
+        },
+        {
+          "species": "Excadrill",
+          "usage": 0.4719
+        },
+        {
+          "species": "Staraptor-Mega",
+          "usage": 0.4582
+        },
+        {
+          "species": "Sinistcha",
+          "usage": 0.3814
+        },
+        {
+          "species": "Rillaboom",
+          "usage": 0.3803
+        }
+      ]
+    },
+    "Sylveon": {
+      "species": "Sylveon",
+      "usage": 0.0961,
+      "moves": [
+        {
+          "name": "Hyper Voice",
+          "usage": 0.9961
+        },
+        {
+          "name": "Detect",
+          "usage": 0.6964
+        },
+        {
+          "name": "Hyper Beam",
+          "usage": 0.4948
+        },
+        {
+          "name": "Quick Attack",
+          "usage": 0.4767
+        },
+        {
+          "name": "Moonblast",
+          "usage": 0.4134
+        },
+        {
+          "name": "Protect",
+          "usage": 0.2985
+        },
+        {
+          "name": "Calm Mind",
+          "usage": 0.2933
+        },
+        {
+          "name": "Yawn",
+          "usage": 0.2364
+        },
+        {
+          "name": "Mystical Fire",
+          "usage": 0.0246
+        },
+        {
+          "name": "Round",
+          "usage": 0.0116
+        }
+      ],
+      "items": [
+        {
+          "name": "Fairy Feather",
+          "usage": 0.9509
+        },
+        {
+          "name": "Life Orb",
+          "usage": 0.0349
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Pixilate",
+          "usage": 0.9987
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Farigiraf",
+          "usage": 0.6202
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.4923
+        },
+        {
+          "species": "Charizard-Mega-Y",
+          "usage": 0.4225
         },
         {
           "species": "Garchomp",
-          "usage": 0.1823
+          "usage": 0.3682
+        },
+        {
+          "species": "Rillaboom",
+          "usage": 0.3682
+        },
+        {
+          "species": "Raichu-Mega-Y",
+          "usage": 0.3372
         }
       ]
     },
     "Tyranitar-Mega": {
       "species": "Tyranitar-Mega",
-      "usage": 0.0801,
+      "usage": 0.0892,
       "moves": [
         {
           "name": "Protect",
-          "usage": 0.9878
+          "usage": 0.9861
         },
         {
           "name": "Rock Slide",
-          "usage": 0.9837
+          "usage": 0.9847
         },
         {
           "name": "Knock Off",
-          "usage": 0.9796
-        },
-        {
-          "name": "Low Kick",
-          "usage": 0.4864
+          "usage": 0.9791
         },
         {
           "name": "Dragon Dance",
-          "usage": 0.3832
+          "usage": 0.5627
+        },
+        {
+          "name": "Low Kick",
+          "usage": 0.3482
         },
         {
           "name": "Ice Punch",
-          "usage": 0.0476
-        },
-        {
-          "name": "High Horsepower",
-          "usage": 0.0353
+          "usage": 0.0279
         },
         {
           "name": "Trick-or-Treat",
-          "usage": 0.0272
-        },
-        {
-          "name": "Earthquake",
-          "usage": 0.0122
+          "usage": 0.0167
         },
         {
           "name": "Fire Punch",
-          "usage": 0.0122
+          "usage": 0.0153
+        },
+        {
+          "name": "High Horsepower",
+          "usage": 0.0125
         }
       ],
       "items": [
@@ -2984,927 +2500,627 @@
       "abilities": [
         {
           "name": "Sand Stream",
-          "usage": 0.9891
+          "usage": 0.9944
         }
       ],
       "teammates": [
         {
           "species": "Excadrill",
-          "usage": 0.7188
-        },
-        {
-          "species": "Gholdengo",
-          "usage": 0.3288
-        },
-        {
-          "species": "Salamence-Mega",
-          "usage": 0.3261
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.3234
-        },
-        {
-          "species": "Sinistcha",
-          "usage": 0.3166
+          "usage": 0.8412
         },
         {
           "species": "Milotic",
-          "usage": 0.3071
-        }
-      ]
-    },
-    "Delphox-Mega": {
-      "species": "Delphox-Mega",
-      "usage": 0.0749,
-      "moves": [
-        {
-          "name": "Protect",
-          "usage": 0.9898
-        },
-        {
-          "name": "Heat Wave",
-          "usage": 0.9898
-        },
-        {
-          "name": "Nasty Plot",
-          "usage": 0.8067
-        },
-        {
-          "name": "Psychic",
-          "usage": 0.7151
-        },
-        {
-          "name": "Psyshock",
-          "usage": 0.2093
-        },
-        {
-          "name": "Encore",
-          "usage": 0.0756
-        },
-        {
-          "name": "Expanding Force",
-          "usage": 0.0596
-        },
-        {
-          "name": "Calm Mind",
-          "usage": 0.0305
-        },
-        {
-          "name": "Dazzling Gleam",
-          "usage": 0.0262
-        },
-        {
-          "name": "Psych Up",
-          "usage": 0.016
-        }
-      ],
-      "items": [
-        {
-          "name": "Delphoxite",
-          "usage": 1
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Blaze",
-          "usage": 0.9186
-        },
-        {
-          "name": "Magician",
-          "usage": 0.048
-        },
-        {
-          "name": "Levitate",
-          "usage": 0.0334
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Sneasler",
-          "usage": 0.6003
-        },
-        {
-          "species": "Kingambit",
-          "usage": 0.5305
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.4942
+          "usage": 0.5989
         },
         {
           "species": "Sinistcha",
-          "usage": 0.4593
+          "usage": 0.5655
         },
         {
-          "species": "Rillaboom",
-          "usage": 0.2602
+          "species": "Gholdengo",
+          "usage": 0.5613
         },
         {
-          "species": "Floette-Eternal-Mega",
-          "usage": 0.2544
+          "species": "Staraptor-Mega",
+          "usage": 0.4554
+        },
+        {
+          "species": "Salamence-Mega",
+          "usage": 0.2451
         }
       ]
     },
     "Primarina": {
       "species": "Primarina",
-      "usage": 0.0742,
+      "usage": 0.0866,
       "moves": [
         {
           "name": "Hyper Voice",
-          "usage": 0.9941
+          "usage": 0.9928
         },
         {
           "name": "Protect",
-          "usage": 0.9897
+          "usage": 0.9857
         },
         {
           "name": "Moonblast",
-          "usage": 0.9707
+          "usage": 0.977
         },
         {
           "name": "Calm Mind",
-          "usage": 0.7229
+          "usage": 0.802
         },
         {
           "name": "Perish Song",
-          "usage": 0.0836
-        },
-        {
-          "name": "Dazzling Gleam",
-          "usage": 0.0719
-        },
-        {
-          "name": "Aqua Jet",
-          "usage": 0.0499
+          "usage": 0.0545
         },
         {
           "name": "Ice Beam",
-          "usage": 0.0337
+          "usage": 0.0416
         },
         {
-          "name": "Energy Ball",
-          "usage": 0.0117
+          "name": "Dazzling Gleam",
+          "usage": 0.0402
         },
         {
           "name": "Icy Wind",
-          "usage": 0.0103
+          "usage": 0.0215
+        },
+        {
+          "name": "Aqua Jet",
+          "usage": 0.0158
+        },
+        {
+          "name": "Life Dew",
+          "usage": 0.01
         }
       ],
       "items": [
         {
           "name": "Leftovers",
-          "usage": 0.5924
+          "usage": 0.7245
         },
         {
           "name": "Life Orb",
-          "usage": 0.1672
+          "usage": 0.1119
         },
         {
           "name": "Sitrus Berry",
-          "usage": 0.0938
-        },
-        {
-          "name": "Grassy Seed",
-          "usage": 0.0675
+          "usage": 0.0617
         },
         {
           "name": "Mystic Water",
-          "usage": 0.0557
+          "usage": 0.0474
         },
         {
-          "name": "Fairy Feather",
-          "usage": 0.0147
+          "name": "Grassy Seed",
+          "usage": 0.0416
         }
       ],
       "abilities": [
         {
           "name": "Liquid Voice",
-          "usage": 0.9971
+          "usage": 0.9928
         }
       ],
       "teammates": [
         {
           "species": "Rillaboom",
-          "usage": 0.7625
+          "usage": 0.8135
         },
         {
           "species": "Raichu-Mega-Y",
-          "usage": 0.5029
+          "usage": 0.6284
         },
         {
           "species": "Gholdengo",
-          "usage": 0.3636
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.3152
+          "usage": 0.4319
         },
         {
           "species": "Staraptor-Mega",
-          "usage": 0.3109
+          "usage": 0.4075
         },
         {
           "species": "Arcanine-Hisui",
-          "usage": 0.283
+          "usage": 0.3458
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.3013
         }
       ]
     },
-    "Raichu-Mega-X": {
-      "species": "Raichu-Mega-X",
-      "usage": 0.0741,
+    "Volcarona": {
+      "species": "Volcarona",
+      "usage": 0.082,
       "moves": [
         {
-          "name": "Fake Out",
-          "usage": 0.9883
-        },
-        {
-          "name": "Volt Tackle",
-          "usage": 0.9251
-        },
-        {
-          "name": "Volt Switch",
-          "usage": 0.8723
-        },
-        {
-          "name": "Feint",
-          "usage": 0.6784
-        },
-        {
           "name": "Protect",
-          "usage": 0.2482
+          "usage": 0.7379
         },
         {
-          "name": "Rising Voltage",
-          "usage": 0.0587
+          "name": "Struggle Bug",
+          "usage": 0.6227
         },
         {
-          "name": "Light Screen",
-          "usage": 0.0441
+          "name": "Rage Powder",
+          "usage": 0.5
         },
         {
-          "name": "Reflect",
-          "usage": 0.0382
+          "name": "Quiver Dance",
+          "usage": 0.4894
         },
         {
-          "name": "Drain Punch",
-          "usage": 0.025
+          "name": "Heat Wave",
+          "usage": 0.45
         },
         {
-          "name": "Play Rough",
-          "usage": 0.0162
+          "name": "Overheat",
+          "usage": 0.397
+        },
+        {
+          "name": "Tailwind",
+          "usage": 0.303
+        },
+        {
+          "name": "Giga Drain",
+          "usage": 0.2333
+        },
+        {
+          "name": "Fiery Dance",
+          "usage": 0.1076
+        },
+        {
+          "name": "Bug Buzz",
+          "usage": 0.0924
         }
       ],
       "items": [
         {
-          "name": "Raichunite X",
-          "usage": 1
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Lightning Rod",
-          "usage": 0.9839
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Archaludon",
-          "usage": 0.7283
+          "name": "Grassy Seed",
+          "usage": 0.3288
         },
         {
-          "species": "Sneasler",
-          "usage": 0.6637
+          "name": "Rocky Helmet",
+          "usage": 0.1939
         },
-        {
-          "species": "Pelipper",
-          "usage": 0.5756
-        },
-        {
-          "species": "Golisopod-Mega",
-          "usage": 0.4963
-        },
-        {
-          "species": "Basculegion",
-          "usage": 0.2819
-        },
-        {
-          "species": "Basculegion-F",
-          "usage": 0.2629
-        }
-      ]
-    },
-    "Milotic": {
-      "species": "Milotic",
-      "usage": 0.0712,
-      "moves": [
-        {
-          "name": "Protect",
-          "usage": 0.7722
-        },
-        {
-          "name": "Scald",
-          "usage": 0.6728
-        },
-        {
-          "name": "Ice Beam",
-          "usage": 0.6651
-        },
-        {
-          "name": "Icy Wind",
-          "usage": 0.4755
-        },
-        {
-          "name": "Muddy Water",
-          "usage": 0.3303
-        },
-        {
-          "name": "Hypnosis",
-          "usage": 0.315
-        },
-        {
-          "name": "Coil",
-          "usage": 0.3089
-        },
-        {
-          "name": "Recover",
-          "usage": 0.211
-        },
-        {
-          "name": "Life Dew",
-          "usage": 0.0902
-        },
-        {
-          "name": "Haze",
-          "usage": 0.0398
-        }
-      ],
-      "items": [
         {
           "name": "Leftovers",
-          "usage": 0.4755
+          "usage": 0.1546
+        },
+        {
+          "name": "Charti Berry",
+          "usage": 0.1167
+        },
+        {
+          "name": "Focus Sash",
+          "usage": 0.0818
         },
         {
           "name": "Sitrus Berry",
-          "usage": 0.3945
+          "usage": 0.0803
         },
         {
-          "name": "Psychic Seed",
-          "usage": 0.052
-        },
-        {
-          "name": "Grassy Seed",
-          "usage": 0.0352
-        },
-        {
-          "name": "Rindo Berry",
-          "usage": 0.0138
+          "name": "Life Orb",
+          "usage": 0.0227
         }
       ],
       "abilities": [
         {
-          "name": "Competitive",
-          "usage": 0.9862
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Gholdengo",
-          "usage": 0.4113
-        },
-        {
-          "species": "Rillaboom",
-          "usage": 0.3899
-        },
-        {
-          "species": "Tyranitar-Mega",
-          "usage": 0.3456
-        },
-        {
-          "species": "Excadrill",
-          "usage": 0.3226
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.3012
-        },
-        {
-          "species": "Staraptor-Mega",
-          "usage": 0.2936
-        }
-      ]
-    },
-    "Arcanine-Hisui": {
-      "species": "Arcanine-Hisui",
-      "usage": 0.0659,
-      "moves": [
-        {
-          "name": "Flare Blitz",
-          "usage": 0.9868
-        },
-        {
-          "name": "Protect",
-          "usage": 0.9868
-        },
-        {
-          "name": "Head Smash",
-          "usage": 0.9455
-        },
-        {
-          "name": "Extreme Speed",
-          "usage": 0.8647
-        },
-        {
-          "name": "Rock Slide",
-          "usage": 0.1584
-        },
-        {
-          "name": "Close Combat",
-          "usage": 0.0165
-        }
-      ],
-      "items": [
-        {
-          "name": "Focus Sash",
-          "usage": 0.9654
-        },
-        {
-          "name": "Choice Scarf",
-          "usage": 0.0116
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Rock Head",
-          "usage": 0.9538
-        },
-        {
-          "name": "Intimidate",
-          "usage": 0.0462
+          "name": "Flame Body",
+          "usage": 0.997
         }
       ],
       "teammates": [
         {
           "species": "Rillaboom",
-          "usage": 0.7954
+          "usage": 0.7667
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.453
         },
         {
           "species": "Raichu-Mega-Y",
-          "usage": 0.7244
+          "usage": 0.45
         },
         {
-          "species": "Gholdengo",
-          "usage": 0.5363
+          "species": "Basculegion",
+          "usage": 0.3364
         },
         {
-          "species": "Staraptor-Mega",
-          "usage": 0.4142
-        },
-        {
-          "species": "Primarina",
-          "usage": 0.3185
+          "species": "Kingambit",
+          "usage": 0.2864
         },
         {
           "species": "Sneasler",
-          "usage": 0.3086
+          "usage": 0.2288
         }
       ]
     },
     "Excadrill": {
       "species": "Excadrill",
-      "usage": 0.0646,
+      "usage": 0.0801,
       "moves": [
         {
           "name": "Iron Head",
-          "usage": 0.995
+          "usage": 0.9985
         },
         {
           "name": "Protect",
-          "usage": 0.9865
+          "usage": 0.9892
         },
         {
           "name": "High Horsepower",
-          "usage": 0.9663
+          "usage": 0.9643
         },
         {
           "name": "Rock Slide",
-          "usage": 0.8182
+          "usage": 0.8729
         },
         {
           "name": "Earthquake",
-          "usage": 0.1549
+          "usage": 0.1194
         },
         {
           "name": "Rock Tomb",
-          "usage": 0.0471
-        },
-        {
-          "name": "Swords Dance",
-          "usage": 0.0135
+          "usage": 0.0279
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "usage": 0.9579
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.0151
-        },
-        {
-          "name": "Choice Scarf",
-          "usage": 0.0118
+          "usage": 0.983
         }
       ],
       "abilities": [
         {
           "name": "Sand Rush",
-          "usage": 0.9731
-        },
-        {
-          "name": "Mold Breaker",
-          "usage": 0.0219
+          "usage": 0.9907
         }
       ],
       "teammates": [
         {
           "species": "Tyranitar-Mega",
-          "usage": 0.8906
-        },
-        {
-          "species": "Salamence-Mega",
-          "usage": 0.4074
-        },
-        {
-          "species": "Gholdengo",
-          "usage": 0.3855
+          "usage": 0.9364
         },
         {
           "species": "Milotic",
-          "usage": 0.3552
+          "usage": 0.6388
         },
         {
-          "species": "Sneasler",
-          "usage": 0.3519
+          "species": "Gholdengo",
+          "usage": 0.6093
         },
         {
-          "species": "Indeedee",
-          "usage": 0.2828
+          "species": "Sinistcha",
+          "usage": 0.5783
+        },
+        {
+          "species": "Staraptor-Mega",
+          "usage": 0.4977
+        },
+        {
+          "species": "Salamence-Mega",
+          "usage": 0.276
         }
       ]
     },
-    "Gengar-Mega": {
-      "species": "Gengar-Mega",
-      "usage": 0.0641,
+    "Garchomp-Mega-Z": {
+      "species": "Garchomp-Mega-Z",
+      "usage": 0.0785,
       "moves": [
         {
           "name": "Protect",
-          "usage": 0.9932
+          "usage": 0.9968
         },
         {
-          "name": "Shadow Ball",
-          "usage": 0.9881
+          "name": "Power Gem",
+          "usage": 0.9256
         },
         {
-          "name": "Sludge Bomb",
-          "usage": 0.8642
+          "name": "Earth Power",
+          "usage": 0.8924
         },
         {
-          "name": "Perish Song",
-          "usage": 0.7114
+          "name": "Dragon Pulse",
+          "usage": 0.5633
         },
         {
-          "name": "Substitute",
-          "usage": 0.1494
+          "name": "Draco Meteor",
+          "usage": 0.4241
         },
         {
-          "name": "Disable",
-          "usage": 0.1138
+          "name": "Flamethrower",
+          "usage": 0.1313
         },
         {
-          "name": "Icy Wind",
-          "usage": 0.0441
+          "name": "Rock Slide",
+          "usage": 0.0206
         },
         {
-          "name": "Focus Blast",
-          "usage": 0.0424
-        },
-        {
-          "name": "Sludge Wave",
-          "usage": 0.0102
-        },
-        {
-          "name": "Nasty Plot",
-          "usage": 0.0102
+          "name": "Dragon Claw",
+          "usage": 0.0111
         }
       ],
       "items": [
         {
-          "name": "Gengarite",
+          "name": "Garchompite Z",
           "usage": 1
         }
       ],
       "abilities": [
         {
-          "name": "Cursed Body",
-          "usage": 0.9423
+          "name": "Rough Skin",
+          "usage": 0.9288
         },
         {
-          "name": "Shadow Tag",
-          "usage": 0.0543
+          "name": "Levitate",
+          "usage": 0.038
+        },
+        {
+          "name": "Sand Veil",
+          "usage": 0.0285
         }
       ],
       "teammates": [
         {
-          "species": "Incineroar",
-          "usage": 0.7776
-        },
-        {
           "species": "Rillaboom",
-          "usage": 0.7538
+          "usage": 0.5807
         },
         {
-          "species": "Politoed",
-          "usage": 0.3107
+          "species": "Incineroar",
+          "usage": 0.481
         },
         {
-          "species": "Kommo-o",
-          "usage": 0.2615
+          "species": "Sneasler",
+          "usage": 0.4067
         },
         {
-          "species": "Archaludon",
-          "usage": 0.2292
+          "species": "Kingambit",
+          "usage": 0.2595
         },
         {
-          "species": "Vivillon",
-          "usage": 0.219
+          "species": "Volcarona",
+          "usage": 0.2184
+        },
+        {
+          "species": "Raichu-Mega-Y",
+          "usage": 0.2089
         }
       ]
     },
-    "Indeedee-F": {
-      "species": "Indeedee-F",
-      "usage": 0.06,
+    "Indeedee": {
+      "species": "Indeedee",
+      "usage": 0.0781,
       "moves": [
         {
+          "name": "Trick Room",
+          "usage": 0.6789
+        },
+        {
           "name": "Follow Me",
-          "usage": 0.9891
+          "usage": 0.5246
         },
         {
           "name": "Helping Hand",
-          "usage": 0.8185
+          "usage": 0.5056
+        },
+        {
+          "name": "Expanding Force",
+          "usage": 0.4626
         },
         {
           "name": "Psychic",
-          "usage": 0.804
-        },
-        {
-          "name": "Trick Room",
-          "usage": 0.7586
+          "usage": 0.4324
         },
         {
           "name": "Protect",
-          "usage": 0.2632
-        },
-        {
-          "name": "Terrain Pulse",
-          "usage": 0.0672
+          "usage": 0.337
         },
         {
           "name": "Imprison",
-          "usage": 0.0599
-        },
-        {
-          "name": "Heal Pulse",
-          "usage": 0.0454
-        },
-        {
-          "name": "Psyshock",
-          "usage": 0.0309
+          "usage": 0.2512
         },
         {
           "name": "Mystical Fire",
-          "usage": 0.02
+          "usage": 0.1971
+        },
+        {
+          "name": "Trick",
+          "usage": 0.1447
+        },
+        {
+          "name": "Hyper Voice",
+          "usage": 0.1399
         }
       ],
       "items": [
         {
           "name": "Rocky Helmet",
-          "usage": 0.4447
-        },
-        {
-          "name": "Colbur Berry",
-          "usage": 0.2269
-        },
-        {
-          "name": "Psychic Seed",
-          "usage": 0.147
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.1234
+          "usage": 0.2623
         },
         {
           "name": "Focus Sash",
-          "usage": 0.029
+          "usage": 0.1876
+        },
+        {
+          "name": "Choice Scarf",
+          "usage": 0.1812
+        },
+        {
+          "name": "Psychic Seed",
+          "usage": 0.1304
+        },
+        {
+          "name": "Colbur Berry",
+          "usage": 0.1145
+        },
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.0731
+        },
+        {
+          "name": "Life Orb",
+          "usage": 0.0254
         }
       ],
       "abilities": [
         {
           "name": "Psychic Surge",
-          "usage": 0.9855
+          "usage": 0.9968
         }
       ],
       "teammates": [
         {
           "species": "Sneasler",
-          "usage": 0.4319
+          "usage": 0.4833
+        },
+        {
+          "species": "Charizard-Mega-Y",
+          "usage": 0.256
         },
         {
           "species": "Gardevoir-Mega",
-          "usage": 0.3539
+          "usage": 0.256
+        },
+        {
+          "species": "Garchomp",
+          "usage": 0.2448
+        },
+        {
+          "species": "Whimsicott",
+          "usage": 0.2035
         },
         {
           "species": "Armarouge",
-          "usage": 0.2378
-        },
-        {
-          "species": "Kingambit",
-          "usage": 0.1742
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.1652
-        },
-        {
-          "species": "Torkoal",
-          "usage": 0.1416
+          "usage": 0.186
         }
       ]
     },
-    "Politoed": {
-      "species": "Politoed",
-      "usage": 0.0546,
+    "Golisopod-Mega": {
+      "species": "Golisopod-Mega",
+      "usage": 0.074,
       "moves": [
         {
+          "name": "Leech Life",
+          "usage": 0.9715
+        },
+        {
+          "name": "Iron Head",
+          "usage": 0.9111
+        },
+        {
           "name": "Protect",
-          "usage": 0.9602
+          "usage": 0.9077
         },
         {
-          "name": "Weather Ball",
-          "usage": 0.8526
+          "name": "Sucker Punch",
+          "usage": 0.6913
         },
         {
-          "name": "Ice Beam",
-          "usage": 0.5797
+          "name": "Drill Run",
+          "usage": 0.151
         },
         {
-          "name": "Muddy Water",
-          "usage": 0.5598
+          "name": "Swords Dance",
+          "usage": 0.151
         },
         {
-          "name": "Perish Song",
-          "usage": 0.3984
+          "name": "Liquidation",
+          "usage": 0.0621
         },
         {
-          "name": "Encore",
-          "usage": 0.239
+          "name": "First Impression",
+          "usage": 0.0302
         },
         {
-          "name": "Helping Hand",
-          "usage": 0.1016
+          "name": "Throat Chop",
+          "usage": 0.0269
         },
         {
-          "name": "Icy Wind",
-          "usage": 0.0896
-        },
-        {
-          "name": "Psych Up",
-          "usage": 0.0598
-        },
-        {
-          "name": "Hypnosis",
-          "usage": 0.0538
+          "name": "Close Combat",
+          "usage": 0.0269
         }
       ],
       "items": [
         {
-          "name": "Sitrus Berry",
-          "usage": 0.4462
-        },
-        {
-          "name": "Mystic Water",
-          "usage": 0.2849
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.1016
-        },
-        {
-          "name": "Leftovers",
-          "usage": 0.0438
-        },
-        {
-          "name": "Damp Rock",
-          "usage": 0.0279
-        },
-        {
-          "name": "Choice Scarf",
-          "usage": 0.0259
-        },
-        {
-          "name": "Expert Belt",
-          "usage": 0.0179
-        },
-        {
-          "name": "Eject Button",
-          "usage": 0.0139
-        },
-        {
-          "name": "Wide Lens",
-          "usage": 0.012
+          "name": "Golisopite",
+          "usage": 1
         }
       ],
       "abilities": [
         {
-          "name": "Drizzle",
-          "usage": 0.9861
+          "name": "Emergency Exit",
+          "usage": 0.948
         },
         {
-          "name": "Water Absorb",
-          "usage": 0.0139
+          "name": "Tough Claws",
+          "usage": 0.052
         }
       ],
       "teammates": [
         {
           "species": "Archaludon",
-          "usage": 0.739
+          "usage": 0.7433
         },
         {
-          "species": "Incineroar",
-          "usage": 0.4343
+          "species": "Pelipper",
+          "usage": 0.6762
         },
         {
-          "species": "Rillaboom",
-          "usage": 0.3825
+          "species": "Sneasler",
+          "usage": 0.5856
         },
         {
-          "species": "Gengar-Mega",
-          "usage": 0.3645
+          "species": "Raichu-Mega-X",
+          "usage": 0.3926
         },
         {
-          "species": "Golisopod-Mega",
-          "usage": 0.3446
+          "species": "Basculegion-F",
+          "usage": 0.2987
         },
         {
-          "species": "Charizard-Mega-Y",
-          "usage": 0.245
+          "species": "Basculegion",
+          "usage": 0.2383
         }
       ]
     },
     "Froslass-Mega": {
       "species": "Froslass-Mega",
-      "usage": 0.0509,
+      "usage": 0.0735,
       "moves": [
         {
           "name": "Blizzard",
-          "usage": 1
+          "usage": 0.9983
         },
         {
           "name": "Protect",
-          "usage": 0.9786
+          "usage": 0.9713
         },
         {
           "name": "Shadow Ball",
-          "usage": 0.953
+          "usage": 0.9493
         },
         {
           "name": "Aurora Veil",
-          "usage": 0.8504
+          "usage": 0.9139
+        },
+        {
+          "name": "Taunt",
+          "usage": 0.0372
         },
         {
           "name": "Rain Dance",
-          "usage": 0.0342
-        },
-        {
-          "name": "Nasty Plot",
-          "usage": 0.0342
+          "usage": 0.0372
         },
         {
           "name": "Thunderbolt",
-          "usage": 0.0214
+          "usage": 0.027
         },
         {
-          "name": "Psychic",
-          "usage": 0.0192
-        },
-        {
-          "name": "Destiny Bond",
-          "usage": 0.0171
-        },
-        {
-          "name": "Weather Ball",
-          "usage": 0.0128
+          "name": "Nasty Plot",
+          "usage": 0.0169
         }
       ],
       "items": [
@@ -3916,771 +3132,695 @@
       "abilities": [
         {
           "name": "Cursed Body",
-          "usage": 0.8248
+          "usage": 0.8497
         },
         {
           "name": "Snow Cloak",
-          "usage": 0.1496
+          "usage": 0.1098
         },
         {
           "name": "Snow Warning",
-          "usage": 0.0256
+          "usage": 0.0405
         }
       ],
       "teammates": [
         {
-          "species": "Kingambit",
-          "usage": 0.5662
-        },
-        {
           "species": "Sneasler",
-          "usage": 0.5641
+          "usage": 0.7534
         },
         {
-          "species": "Rillaboom",
-          "usage": 0.4145
+          "species": "Kingambit",
+          "usage": 0.7179
         },
         {
           "species": "Basculegion",
-          "usage": 0.2842
+          "usage": 0.3412
         },
         {
           "species": "Garchomp",
-          "usage": 0.2222
+          "usage": 0.3311
         },
         {
-          "species": "Raichu-Mega-Y",
-          "usage": 0.1944
+          "species": "Rillaboom",
+          "usage": 0.2821
+        },
+        {
+          "species": "Whimsicott",
+          "usage": 0.2703
         }
       ]
     },
-    "Dragonite-Mega": {
-      "species": "Dragonite-Mega",
-      "usage": 0.0481,
+    "Arcanine-Hisui": {
+      "species": "Arcanine-Hisui",
+      "usage": 0.0701,
       "moves": [
         {
+          "name": "Flare Blitz",
+          "usage": 0.9982
+        },
+        {
           "name": "Protect",
-          "usage": 0.9729
-        },
-        {
-          "name": "Dragon Pulse",
-          "usage": 0.9367
-        },
-        {
-          "name": "Tailwind",
-          "usage": 0.8394
-        },
-        {
-          "name": "Heat Wave",
-          "usage": 0.7738
-        },
-        {
-          "name": "Flamethrower",
-          "usage": 0.1154
-        },
-        {
-          "name": "Hurricane",
-          "usage": 0.0701
+          "usage": 0.9894
         },
         {
           "name": "Extreme Speed",
-          "usage": 0.0634
+          "usage": 0.9273
         },
         {
-          "name": "Thunderbolt",
-          "usage": 0.052
-        },
-        {
-          "name": "Draco Meteor",
-          "usage": 0.0385
-        },
-        {
-          "name": "Thunder",
-          "usage": 0.0317
-        }
-      ],
-      "items": [
-        {
-          "name": "Dragoninite",
-          "usage": 1
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Inner Focus",
-          "usage": 0.6358
-        },
-        {
-          "name": "Multiscale",
-          "usage": 0.362
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Rillaboom",
-          "usage": 0.6923
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.6833
-        },
-        {
-          "species": "Kingambit",
-          "usage": 0.448
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.4276
-        },
-        {
-          "species": "Gholdengo",
-          "usage": 0.3507
-        },
-        {
-          "species": "Basculegion",
-          "usage": 0.3213
-        }
-      ]
-    },
-    "Kommo-o": {
-      "species": "Kommo-o",
-      "usage": 0.0481,
-      "moves": [
-        {
-          "name": "Protect",
-          "usage": 0.991
-        },
-        {
-          "name": "Clanging Scales",
-          "usage": 0.9864
-        },
-        {
-          "name": "Aura Sphere",
-          "usage": 0.9751
-        },
-        {
-          "name": "Clangorous Soul",
-          "usage": 0.7602
-        },
-        {
-          "name": "Flamethrower",
-          "usage": 0.1516
-        },
-        {
-          "name": "Vacuum Wave",
-          "usage": 0.0747
-        },
-        {
-          "name": "Draco Meteor",
-          "usage": 0.0113
-        }
-      ],
-      "items": [
-        {
-          "name": "Leftovers",
-          "usage": 0.6041
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.2805
-        },
-        {
-          "name": "Dragon Fang",
-          "usage": 0.052
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.0226
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Soundproof",
-          "usage": 0.7851
-        },
-        {
-          "name": "Bulletproof",
-          "usage": 0.1561
-        },
-        {
-          "name": "Overcoat",
-          "usage": 0.0588
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Incineroar",
-          "usage": 0.5158
-        },
-        {
-          "species": "Rillaboom",
-          "usage": 0.4344
-        },
-        {
-          "species": "Kingambit",
-          "usage": 0.3552
-        },
-        {
-          "species": "Gengar-Mega",
-          "usage": 0.3484
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.2398
-        },
-        {
-          "species": "Indeedee",
-          "usage": 0.181
-        }
-      ]
-    },
-    "Gardevoir-Mega": {
-      "species": "Gardevoir-Mega",
-      "usage": 0.0458,
-      "moves": [
-        {
-          "name": "Hyper Voice",
-          "usage": 0.9786
-        },
-        {
-          "name": "Protect",
-          "usage": 0.9763
-        },
-        {
-          "name": "Expanding Force",
-          "usage": 0.9145
-        },
-        {
-          "name": "Calm Mind",
-          "usage": 0.2304
-        },
-        {
-          "name": "Trick Room",
-          "usage": 0.2209
-        },
-        {
-          "name": "Thunderbolt",
-          "usage": 0.1663
-        },
-        {
-          "name": "Mystical Fire",
-          "usage": 0.1615
-        },
-        {
-          "name": "Moonblast",
-          "usage": 0.0831
-        },
-        {
-          "name": "Shadow Ball",
-          "usage": 0.0428
-        },
-        {
-          "name": "Psychic",
-          "usage": 0.038
-        }
-      ],
-      "items": [
-        {
-          "name": "Gardevoirite",
-          "usage": 1
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Trace",
-          "usage": 0.7363
-        },
-        {
-          "name": "Synchronize",
-          "usage": 0.1544
-        },
-        {
-          "name": "Telepathy",
-          "usage": 0.0998
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Sneasler",
-          "usage": 0.5154
-        },
-        {
-          "species": "Indeedee-F",
-          "usage": 0.4632
-        },
-        {
-          "species": "Indeedee",
-          "usage": 0.4632
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.1853
-        },
-        {
-          "species": "Armarouge",
-          "usage": 0.1734
-        },
-        {
-          "species": "Basculegion",
-          "usage": 0.1568
-        }
-      ]
-    },
-    "Torkoal": {
-      "species": "Torkoal",
-      "usage": 0.0421,
-      "moves": [
-        {
-          "name": "Eruption",
-          "usage": 0.9535
-        },
-        {
-          "name": "Protect",
-          "usage": 0.9535
-        },
-        {
-          "name": "Weather Ball",
-          "usage": 0.677
-        },
-        {
-          "name": "Earth Power",
-          "usage": 0.4729
-        },
-        {
-          "name": "Heat Wave",
-          "usage": 0.3954
-        },
-        {
-          "name": "Helping Hand",
-          "usage": 0.1912
-        },
-        {
-          "name": "Solar Beam",
-          "usage": 0.1912
-        },
-        {
-          "name": "Ancient Power",
-          "usage": 0.031
-        },
-        {
-          "name": "Overheat",
-          "usage": 0.0258
-        },
-        {
-          "name": "Yawn",
-          "usage": 0.0233
-        }
-      ],
-      "items": [
-        {
-          "name": "Charcoal",
-          "usage": 0.9199
-        },
-        {
-          "name": "Life Orb",
-          "usage": 0.0284
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.0181
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Drought",
-          "usage": 0.9923
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Farigiraf",
-          "usage": 0.5349
-        },
-        {
-          "species": "Incineroar",
-          "usage": 0.2739
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.2532
-        },
-        {
-          "species": "Sylveon",
-          "usage": 0.2507
-        },
-        {
-          "species": "Kingambit",
-          "usage": 0.2455
-        },
-        {
-          "species": "Garchomp-Mega-Z",
-          "usage": 0.2119
-        }
-      ]
-    },
-    "Annihilape": {
-      "species": "Annihilape",
-      "usage": 0.038,
-      "moves": [
-        {
-          "name": "Close Combat",
-          "usage": 0.6533
-        },
-        {
-          "name": "Protect",
-          "usage": 0.4126
-        },
-        {
-          "name": "Shadow Claw",
-          "usage": 0.3868
-        },
-        {
-          "name": "Rage Fist",
-          "usage": 0.3811
-        },
-        {
-          "name": "Ice Punch",
-          "usage": 0.3754
-        },
-        {
-          "name": "Drain Punch",
-          "usage": 0.3324
-        },
-        {
-          "name": "Phantom Force",
-          "usage": 0.2837
-        },
-        {
-          "name": "Bulk Up",
-          "usage": 0.2607
+          "name": "Head Smash",
+          "usage": 0.8989
         },
         {
           "name": "Rock Slide",
-          "usage": 0.235
-        },
-        {
-          "name": "U-turn",
-          "usage": 0.2206
+          "usage": 0.156
         }
       ],
       "items": [
         {
-          "name": "Choice Scarf",
-          "usage": 0.5731
-        },
-        {
-          "name": "Leftovers",
-          "usage": 0.1834
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.0774
-        },
-        {
           "name": "Focus Sash",
-          "usage": 0.0516
+          "usage": 0.9592
         },
         {
           "name": "Life Orb",
-          "usage": 0.0459
+          "usage": 0.016
         },
         {
-          "name": "Psychic Seed",
-          "usage": 0.0172
-        },
-        {
-          "name": "Spell Tag",
-          "usage": 0.0115
-        },
-        {
-          "name": "Kasib Berry",
-          "usage": 0.0115
+          "name": "Sitrus Berry",
+          "usage": 0.0142
         }
       ],
       "abilities": [
         {
-          "name": "Defiant",
-          "usage": 0.9885
+          "name": "Rock Head",
+          "usage": 0.9663
+        },
+        {
+          "name": "Intimidate",
+          "usage": 0.0337
         }
       ],
       "teammates": [
         {
           "species": "Rillaboom",
-          "usage": 0.3352
-        },
-        {
-          "species": "Tyranitar-Mega",
-          "usage": 0.2235
-        },
-        {
-          "species": "Gholdengo",
-          "usage": 0.1977
-        },
-        {
-          "species": "Sinistcha",
-          "usage": 0.1719
+          "usage": 0.8493
         },
         {
           "species": "Raichu-Mega-Y",
-          "usage": 0.1461
+          "usage": 0.7748
         },
         {
-          "species": "Incineroar",
-          "usage": 0.1433
+          "species": "Gholdengo",
+          "usage": 0.6631
+        },
+        {
+          "species": "Staraptor-Mega",
+          "usage": 0.6153
+        },
+        {
+          "species": "Primarina",
+          "usage": 0.4273
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.1897
         }
       ]
     },
-    "Swampert-Mega": {
-      "species": "Swampert-Mega",
-      "usage": 0.034,
+    "Venusaur": {
+      "species": "Venusaur",
+      "usage": 0.0631,
       "moves": [
         {
+          "name": "Sludge Bomb",
+          "usage": 0.9764
+        },
+        {
           "name": "Protect",
-          "usage": 0.9776
+          "usage": 0.9567
         },
         {
-          "name": "Wave Crash",
-          "usage": 0.9391
+          "name": "Sleep Powder",
+          "usage": 0.7677
         },
         {
-          "name": "Ice Punch",
-          "usage": 0.8365
-        },
-        {
-          "name": "Earthquake",
-          "usage": 0.6058
-        },
-        {
-          "name": "High Horsepower",
-          "usage": 0.3814
+          "name": "Leaf Storm",
+          "usage": 0.7539
         },
         {
           "name": "Earth Power",
-          "usage": 0.0385
+          "usage": 0.3917
         },
         {
-          "name": "Ice Beam",
-          "usage": 0.0353
+          "name": "Giga Drain",
+          "usage": 0.063
         },
         {
-          "name": "Muddy Water",
-          "usage": 0.0321
+          "name": "Energy Ball",
+          "usage": 0.0433
         },
         {
-          "name": "Flip Turn",
-          "usage": 0.0256
-        },
-        {
-          "name": "Rock Slide",
-          "usage": 0.0256
+          "name": "Solar Beam",
+          "usage": 0.0236
         }
       ],
       "items": [
         {
-          "name": "Swampertite",
+          "name": "Focus Sash",
+          "usage": 0.6437
+        },
+        {
+          "name": "Life Orb",
+          "usage": 0.2638
+        },
+        {
+          "name": "Wide Lens",
+          "usage": 0.0571
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Chlorophyll",
+          "usage": 0.9784
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Charizard-Mega-Y",
+          "usage": 0.8917
+        },
+        {
+          "species": "Garchomp",
+          "usage": 0.5374
+        },
+        {
+          "species": "Archaludon",
+          "usage": 0.3642
+        },
+        {
+          "species": "Grimmsnarl",
+          "usage": 0.3366
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.3347
+        },
+        {
+          "species": "Pelipper",
+          "usage": 0.3287
+        }
+      ]
+    },
+    "Indeedee-F": {
+      "species": "Indeedee-F",
+      "usage": 0.062,
+      "moves": [
+        {
+          "name": "Follow Me",
+          "usage": 0.992
+        },
+        {
+          "name": "Helping Hand",
+          "usage": 0.8377
+        },
+        {
+          "name": "Trick Room",
+          "usage": 0.7896
+        },
+        {
+          "name": "Psychic",
+          "usage": 0.7736
+        },
+        {
+          "name": "Protect",
+          "usage": 0.2585
+        },
+        {
+          "name": "Imprison",
+          "usage": 0.0802
+        },
+        {
+          "name": "Dazzling Gleam",
+          "usage": 0.0441
+        },
+        {
+          "name": "Terrain Pulse",
+          "usage": 0.0421
+        },
+        {
+          "name": "Psyshock",
+          "usage": 0.0261
+        },
+        {
+          "name": "Heal Pulse",
+          "usage": 0.02
+        }
+      ],
+      "items": [
+        {
+          "name": "Rocky Helmet",
+          "usage": 0.4429
+        },
+        {
+          "name": "Colbur Berry",
+          "usage": 0.1844
+        },
+        {
+          "name": "Psychic Seed",
+          "usage": 0.1824
+        },
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.1523
+        },
+        {
+          "name": "Focus Sash",
+          "usage": 0.01
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Psychic Surge",
+          "usage": 0.988
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Sneasler",
+          "usage": 0.4108
+        },
+        {
+          "species": "Gardevoir-Mega",
+          "usage": 0.3287
+        },
+        {
+          "species": "Armarouge",
+          "usage": 0.3126
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.1663
+        },
+        {
+          "species": "Torkoal",
+          "usage": 0.1263
+        },
+        {
+          "species": "Hatterene",
+          "usage": 0.1243
+        }
+      ]
+    },
+    "Delphox-Mega": {
+      "species": "Delphox-Mega",
+      "usage": 0.0591,
+      "moves": [
+        {
+          "name": "Heat Wave",
+          "usage": 0.9937
+        },
+        {
+          "name": "Protect",
+          "usage": 0.9748
+        },
+        {
+          "name": "Nasty Plot",
+          "usage": 0.8319
+        },
+        {
+          "name": "Psychic",
+          "usage": 0.7542
+        },
+        {
+          "name": "Psyshock",
+          "usage": 0.1849
+        },
+        {
+          "name": "Encore",
+          "usage": 0.084
+        },
+        {
+          "name": "Expanding Force",
+          "usage": 0.0504
+        },
+        {
+          "name": "Dazzling Gleam",
+          "usage": 0.0252
+        },
+        {
+          "name": "Flamethrower",
+          "usage": 0.0168
+        },
+        {
+          "name": "Calm Mind",
+          "usage": 0.0147
+        }
+      ],
+      "items": [
+        {
+          "name": "Delphoxite",
           "usage": 1
         }
       ],
       "abilities": [
         {
-          "name": "Torrent",
-          "usage": 0.6186
+          "name": "Blaze",
+          "usage": 0.9559
         },
         {
-          "name": "Damp",
-          "usage": 0.3462
+          "name": "Levitate",
+          "usage": 0.0231
         },
         {
-          "name": "Swift Swim",
-          "usage": 0.0353
+          "name": "Magician",
+          "usage": 0.021
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Sneasler",
+          "usage": 0.6513
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.645
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.5126
+        },
+        {
+          "species": "Sinistcha",
+          "usage": 0.4958
+        },
+        {
+          "species": "Floette-Eternal-Mega",
+          "usage": 0.3971
+        },
+        {
+          "species": "Garchomp",
+          "usage": 0.1786
+        }
+      ]
+    },
+    "Grimmsnarl": {
+      "species": "Grimmsnarl",
+      "usage": 0.0568,
+      "moves": [
+        {
+          "name": "Light Screen",
+          "usage": 0.9541
+        },
+        {
+          "name": "Reflect",
+          "usage": 0.9519
+        },
+        {
+          "name": "Parting Shot",
+          "usage": 0.9234
+        },
+        {
+          "name": "Spirit Break",
+          "usage": 0.8928
+        },
+        {
+          "name": "Fake Out",
+          "usage": 0.0744
+        },
+        {
+          "name": "Foul Play",
+          "usage": 0.0306
+        },
+        {
+          "name": "Throat Chop",
+          "usage": 0.0263
+        },
+        {
+          "name": "Trick-or-Treat",
+          "usage": 0.0263
+        },
+        {
+          "name": "Scary Face",
+          "usage": 0.0241
+        },
+        {
+          "name": "Sucker Punch",
+          "usage": 0.0197
+        }
+      ],
+      "items": [
+        {
+          "name": "Light Clay",
+          "usage": 0.9497
+        },
+        {
+          "name": "Roseli Berry",
+          "usage": 0.0109
+        },
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.0109
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Prankster",
+          "usage": 0.9934
         }
       ],
       "teammates": [
         {
           "species": "Archaludon",
-          "usage": 0.8494
+          "usage": 0.7112
         },
         {
           "species": "Pelipper",
-          "usage": 0.8237
-        },
-        {
-          "species": "Grimmsnarl",
-          "usage": 0.2917
-        },
-        {
-          "species": "Golisopod-Mega",
-          "usage": 0.2789
-        },
-        {
-          "species": "Rillaboom",
-          "usage": 0.1923
+          "usage": 0.6236
         },
         {
           "species": "Charizard-Mega-Y",
-          "usage": 0.1859
+          "usage": 0.5536
+        },
+        {
+          "species": "Venusaur",
+          "usage": 0.3742
+        },
+        {
+          "species": "Garchomp",
+          "usage": 0.232
+        },
+        {
+          "species": "Swampert-Mega",
+          "usage": 0.2013
         }
       ]
     },
-    "Armarouge": {
-      "species": "Armarouge",
-      "usage": 0.0325,
+    "Gengar-Mega": {
+      "species": "Gengar-Mega",
+      "usage": 0.0548,
       "moves": [
         {
-          "name": "Armor Cannon",
-          "usage": 0.9498
-        },
-        {
-          "name": "Expanding Force",
-          "usage": 0.8562
-        },
-        {
           "name": "Protect",
-          "usage": 0.6488
+          "usage": 0.9955
         },
         {
-          "name": "Wide Guard",
-          "usage": 0.5886
+          "name": "Shadow Ball",
+          "usage": 0.9887
         },
         {
-          "name": "Trick Room",
-          "usage": 0.4582
+          "name": "Sludge Bomb",
+          "usage": 0.8617
         },
         {
-          "name": "Aura Sphere",
-          "usage": 0.1371
+          "name": "Perish Song",
+          "usage": 0.78
         },
         {
-          "name": "Heat Wave",
-          "usage": 0.1171
+          "name": "Substitute",
+          "usage": 0.1088
         },
         {
-          "name": "Psychic",
-          "usage": 0.0669
+          "name": "Disable",
+          "usage": 0.0907
         },
         {
-          "name": "Psyshock",
-          "usage": 0.0535
+          "name": "Icy Wind",
+          "usage": 0.0748
         },
         {
-          "name": "Flash Cannon",
-          "usage": 0.0234
+          "name": "Focus Blast",
+          "usage": 0.0204
+        },
+        {
+          "name": "Nasty Plot",
+          "usage": 0.0136
+        },
+        {
+          "name": "Sludge Wave",
+          "usage": 0.0113
         }
       ],
       "items": [
         {
-          "name": "Life Orb",
-          "usage": 0.4482
-        },
-        {
-          "name": "Focus Sash",
-          "usage": 0.3345
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.0769
-        },
-        {
-          "name": "Psychic Seed",
-          "usage": 0.0368
-        },
-        {
-          "name": "Twisted Spoon",
-          "usage": 0.0268
-        },
-        {
-          "name": "Charcoal",
-          "usage": 0.0134
-        },
-        {
-          "name": "Kasib Berry",
-          "usage": 0.0134
-        },
-        {
-          "name": "Leftovers",
-          "usage": 0.01
-        },
-        {
-          "name": "Colbur Berry",
-          "usage": 0.01
+          "name": "Gengarite",
+          "usage": 1
         }
       ],
       "abilities": [
         {
-          "name": "Flash Fire",
-          "usage": 0.8696
+          "name": "Cursed Body",
+          "usage": 0.9184
         },
         {
-          "name": "Weak Armor",
-          "usage": 0.1304
+          "name": "Shadow Tag",
+          "usage": 0.0703
         }
       ],
       "teammates": [
         {
-          "species": "Indeedee-F",
-          "usage": 0.4381
+          "species": "Rillaboom",
+          "usage": 0.8027
         },
         {
-          "species": "Sneasler",
-          "usage": 0.4013
+          "species": "Incineroar",
+          "usage": 0.7869
         },
         {
-          "species": "Indeedee",
-          "usage": 0.3813
+          "species": "Politoed",
+          "usage": 0.3107
         },
         {
           "species": "Kingambit",
-          "usage": 0.2843
+          "usage": 0.3039
         },
         {
-          "species": "Gardevoir-Mega",
-          "usage": 0.2442
+          "species": "Archaludon",
+          "usage": 0.2721
         },
         {
-          "species": "Raichu-Mega-Y",
-          "usage": 0.1271
+          "species": "Sneasler",
+          "usage": 0.2608
+        }
+      ]
+    },
+    "Raichu-Mega-X": {
+      "species": "Raichu-Mega-X",
+      "usage": 0.0512,
+      "moves": [
+        {
+          "name": "Fake Out",
+          "usage": 0.9757
+        },
+        {
+          "name": "Volt Tackle",
+          "usage": 0.9175
+        },
+        {
+          "name": "Volt Switch",
+          "usage": 0.8835
+        },
+        {
+          "name": "Feint",
+          "usage": 0.7015
+        },
+        {
+          "name": "Protect",
+          "usage": 0.2282
+        },
+        {
+          "name": "Rising Voltage",
+          "usage": 0.068
+        },
+        {
+          "name": "Reflect",
+          "usage": 0.034
+        },
+        {
+          "name": "Charm",
+          "usage": 0.0315
+        },
+        {
+          "name": "Drain Punch",
+          "usage": 0.0315
+        },
+        {
+          "name": "Light Screen",
+          "usage": 0.0243
+        }
+      ],
+      "items": [
+        {
+          "name": "Raichunite X",
+          "usage": 1
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Lightning Rod",
+          "usage": 0.9733
+        },
+        {
+          "name": "Electric Surge",
+          "usage": 0.0146
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Sneasler",
+          "usage": 0.75
+        },
+        {
+          "species": "Archaludon",
+          "usage": 0.7257
+        },
+        {
+          "species": "Pelipper",
+          "usage": 0.6723
+        },
+        {
+          "species": "Golisopod-Mega",
+          "usage": 0.568
+        },
+        {
+          "species": "Basculegion-F",
+          "usage": 0.3786
+        },
+        {
+          "species": "Basculegion",
+          "usage": 0.2864
         }
       ]
     },
     "Camerupt-Mega": {
       "species": "Camerupt-Mega",
-      "usage": 0.0313,
+      "usage": 0.0462,
       "moves": [
         {
           "name": "Earth Power",
-          "usage": 0.9965
+          "usage": 0.9973
         },
         {
           "name": "Protect",
-          "usage": 0.9618
+          "usage": 0.9893
         },
         {
           "name": "Ancient Power",
-          "usage": 0.8785
+          "usage": 0.9462
         },
         {
           "name": "Heat Wave",
-          "usage": 0.7986
+          "usage": 0.9328
         },
         {
           "name": "Eruption",
-          "usage": 0.2083
-        },
-        {
-          "name": "Flamethrower",
-          "usage": 0.066
-        },
-        {
-          "name": "Overheat",
-          "usage": 0.0347
-        },
-        {
-          "name": "Substitute",
-          "usage": 0.0278
+          "usage": 0.0726
         },
         {
           "name": "Flash Cannon",
-          "usage": 0.0104
+          "usage": 0.0215
+        },
+        {
+          "name": "Flamethrower",
+          "usage": 0.0215
         }
       ],
       "items": [
@@ -4692,683 +3832,991 @@
       "abilities": [
         {
           "name": "Solid Rock",
-          "usage": 0.8958
+          "usage": 0.914
         },
         {
           "name": "Magma Armor",
-          "usage": 0.0764
+          "usage": 0.0538
         },
         {
           "name": "Sheer Force",
-          "usage": 0.0174
-        },
-        {
-          "name": "Anger Point",
-          "usage": 0.0104
+          "usage": 0.0242
         }
       ],
       "teammates": [
         {
           "species": "Farigiraf",
-          "usage": 0.7674
+          "usage": 0.8817
         },
         {
           "species": "Rillaboom",
-          "usage": 0.5451
+          "usage": 0.7446
         },
         {
           "species": "Incineroar",
-          "usage": 0.4306
-        },
-        {
-          "species": "Sylveon",
-          "usage": 0.3854
+          "usage": 0.6882
         },
         {
           "species": "Raichu-Mega-Y",
-          "usage": 0.3299
+          "usage": 0.6317
         },
         {
-          "species": "Kingambit",
-          "usage": 0.2465
+          "species": "Sylveon",
+          "usage": 0.4785
+        },
+        {
+          "species": "Primarina",
+          "usage": 0.2634
         }
       ]
     },
-    "Basculegion-F": {
-      "species": "Basculegion-F",
-      "usage": 0.0292,
+    "Gardevoir-Mega": {
+      "species": "Gardevoir-Mega",
+      "usage": 0.0441,
       "moves": [
         {
-          "name": "Shadow Ball",
+          "name": "Protect",
+          "usage": 0.9803
+        },
+        {
+          "name": "Hyper Voice",
+          "usage": 0.9606
+        },
+        {
+          "name": "Expanding Force",
+          "usage": 0.9211
+        },
+        {
+          "name": "Thunderbolt",
+          "usage": 0.2282
+        },
+        {
+          "name": "Trick Room",
+          "usage": 0.1803
+        },
+        {
+          "name": "Calm Mind",
+          "usage": 0.1662
+        },
+        {
+          "name": "Mystical Fire",
+          "usage": 0.1578
+        },
+        {
+          "name": "Moonblast",
+          "usage": 0.1352
+        },
+        {
+          "name": "Aura Sphere",
+          "usage": 0.0535
+        },
+        {
+          "name": "Psychic",
+          "usage": 0.0451
+        }
+      ],
+      "items": [
+        {
+          "name": "Gardevoirite",
           "usage": 1
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Trace",
+          "usage": 0.6563
         },
         {
-          "name": "Muddy Water",
-          "usage": 0.9888
+          "name": "Synchronize",
+          "usage": 0.2366
         },
         {
-          "name": "Ice Beam",
-          "usage": 0.9776
+          "name": "Telepathy",
+          "usage": 0.0901
+        },
+        {
+          "name": "Pixilate",
+          "usage": 0.0169
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Sneasler",
+          "usage": 0.5014
+        },
+        {
+          "species": "Indeedee-F",
+          "usage": 0.462
+        },
+        {
+          "species": "Indeedee",
+          "usage": 0.4535
+        },
+        {
+          "species": "Armarouge",
+          "usage": 0.2338
+        },
+        {
+          "species": "Garchomp",
+          "usage": 0.1803
+        },
+        {
+          "species": "Kommo-o",
+          "usage": 0.1437
+        }
+      ]
+    },
+    "Torkoal": {
+      "species": "Torkoal",
+      "usage": 0.0405,
+      "moves": [
+        {
+          "name": "Protect",
+          "usage": 0.9632
+        },
+        {
+          "name": "Eruption",
+          "usage": 0.9356
+        },
+        {
+          "name": "Weather Ball",
+          "usage": 0.7301
+        },
+        {
+          "name": "Heat Wave",
+          "usage": 0.411
+        },
+        {
+          "name": "Earth Power",
+          "usage": 0.3712
+        },
+        {
+          "name": "Helping Hand",
+          "usage": 0.2485
+        },
+        {
+          "name": "Solar Beam",
+          "usage": 0.1472
+        },
+        {
+          "name": "Overheat",
+          "usage": 0.0522
+        },
+        {
+          "name": "Yawn",
+          "usage": 0.0337
+        },
+        {
+          "name": "Ancient Power",
+          "usage": 0.0245
+        }
+      ],
+      "items": [
+        {
+          "name": "Charcoal",
+          "usage": 0.8926
+        },
+        {
+          "name": "Leftovers",
+          "usage": 0.0429
+        },
+        {
+          "name": "Life Orb",
+          "usage": 0.0337
+        },
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.0184
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Drought",
+          "usage": 0.9969
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Farigiraf",
+          "usage": 0.5215
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.2546
+        },
+        {
+          "species": "Indeedee-F",
+          "usage": 0.1933
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.1841
+        },
+        {
+          "species": "Venusaur",
+          "usage": 0.1779
+        },
+        {
+          "species": "Sneasler",
+          "usage": 0.1779
+        }
+      ]
+    },
+    "Dragonite-Mega": {
+      "species": "Dragonite-Mega",
+      "usage": 0.0402,
+      "moves": [
+        {
+          "name": "Protect",
+          "usage": 0.9784
+        },
+        {
+          "name": "Dragon Pulse",
+          "usage": 0.9414
+        },
+        {
+          "name": "Tailwind",
+          "usage": 0.7778
+        },
+        {
+          "name": "Heat Wave",
+          "usage": 0.7624
+        },
+        {
+          "name": "Flamethrower",
+          "usage": 0.1512
+        },
+        {
+          "name": "Hurricane",
+          "usage": 0.0864
+        },
+        {
+          "name": "Thunderbolt",
+          "usage": 0.0617
+        },
+        {
+          "name": "Thunder",
+          "usage": 0.0556
+        },
+        {
+          "name": "Extreme Speed",
+          "usage": 0.0494
+        },
+        {
+          "name": "Draco Meteor",
+          "usage": 0.037
+        }
+      ],
+      "items": [
+        {
+          "name": "Dragoninite",
+          "usage": 1
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Inner Focus",
+          "usage": 0.5957
+        },
+        {
+          "name": "Multiscale",
+          "usage": 0.4043
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Sneasler",
+          "usage": 0.6512
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.5648
+        },
+        {
+          "species": "Basculegion",
+          "usage": 0.5124
+        },
+        {
+          "species": "Rillaboom",
+          "usage": 0.4907
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.358
+        },
+        {
+          "species": "Floette-Eternal-Mega",
+          "usage": 0.3117
+        }
+      ]
+    },
+    "Armarouge": {
+      "species": "Armarouge",
+      "usage": 0.0383,
+      "moves": [
+        {
+          "name": "Armor Cannon",
+          "usage": 0.9448
+        },
+        {
+          "name": "Expanding Force",
+          "usage": 0.9318
+        },
+        {
+          "name": "Wide Guard",
+          "usage": 0.6981
         },
         {
           "name": "Protect",
-          "usage": 0.9627
+          "usage": 0.6266
         },
         {
-          "name": "Flip Turn",
-          "usage": 0.0261
+          "name": "Trick Room",
+          "usage": 0.3994
         },
         {
-          "name": "Icy Wind",
-          "usage": 0.0187
+          "name": "Heat Wave",
+          "usage": 0.1331
         },
         {
-          "name": "Hydro Pump",
-          "usage": 0.0112
+          "name": "Aura Sphere",
+          "usage": 0.1136
         },
         {
-          "name": "Surf",
-          "usage": 0.0112
+          "name": "Psyshock",
+          "usage": 0.0584
+        },
+        {
+          "name": "Flash Cannon",
+          "usage": 0.0162
+        },
+        {
+          "name": "Dark Pulse",
+          "usage": 0.013
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "usage": 0.8731
+          "usage": 0.4838
         },
         {
           "name": "Life Orb",
-          "usage": 0.0672
-        },
-        {
-          "name": "Choice Scarf",
-          "usage": 0.0373
+          "usage": 0.263
         },
         {
           "name": "Sitrus Berry",
-          "usage": 0.0112
+          "usage": 0.1104
+        },
+        {
+          "name": "Twisted Spoon",
+          "usage": 0.0487
+        },
+        {
+          "name": "Psychic Seed",
+          "usage": 0.0357
+        },
+        {
+          "name": "Colbur Berry",
+          "usage": 0.0195
         }
       ],
       "abilities": [
         {
-          "name": "Swift Swim",
-          "usage": 0.9403
+          "name": "Flash Fire",
+          "usage": 0.6591
         },
         {
-          "name": "Adaptability",
-          "usage": 0.0597
+          "name": "Weak Armor",
+          "usage": 0.3409
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Indeedee-F",
+          "usage": 0.5065
+        },
+        {
+          "species": "Sneasler",
+          "usage": 0.3864
+        },
+        {
+          "species": "Indeedee",
+          "usage": 0.3799
+        },
+        {
+          "species": "Gardevoir-Mega",
+          "usage": 0.2695
+        },
+        {
+          "species": "Kommo-o",
+          "usage": 0.1688
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.1623
+        }
+      ]
+    },
+    "Politoed": {
+      "species": "Politoed",
+      "usage": 0.038,
+      "moves": [
+        {
+          "name": "Protect",
+          "usage": 0.9608
+        },
+        {
+          "name": "Weather Ball",
+          "usage": 0.8628
+        },
+        {
+          "name": "Muddy Water",
+          "usage": 0.5131
+        },
+        {
+          "name": "Perish Song",
+          "usage": 0.4608
+        },
+        {
+          "name": "Ice Beam",
+          "usage": 0.4608
+        },
+        {
+          "name": "Encore",
+          "usage": 0.2092
+        },
+        {
+          "name": "Hypnosis",
+          "usage": 0.1503
+        },
+        {
+          "name": "Helping Hand",
+          "usage": 0.1471
+        },
+        {
+          "name": "Icy Wind",
+          "usage": 0.1372
+        },
+        {
+          "name": "Earth Power",
+          "usage": 0.0392
+        }
+      ],
+      "items": [
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.5294
+        },
+        {
+          "name": "Mystic Water",
+          "usage": 0.2124
+        },
+        {
+          "name": "Life Orb",
+          "usage": 0.1144
+        },
+        {
+          "name": "Choice Scarf",
+          "usage": 0.0294
+        },
+        {
+          "name": "Damp Rock",
+          "usage": 0.0261
+        },
+        {
+          "name": "Leftovers",
+          "usage": 0.0229
+        },
+        {
+          "name": "Zoom Lens",
+          "usage": 0.0131
+        },
+        {
+          "name": "Eject Button",
+          "usage": 0.0131
+        },
+        {
+          "name": "Wacan Berry",
+          "usage": 0.0131
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Drizzle",
+          "usage": 0.9902
         }
       ],
       "teammates": [
         {
           "species": "Archaludon",
-          "usage": 0.944
+          "usage": 0.7026
         },
         {
-          "species": "Pelipper",
-          "usage": 0.9291
+          "species": "Incineroar",
+          "usage": 0.4706
+        },
+        {
+          "species": "Gengar-Mega",
+          "usage": 0.4477
+        },
+        {
+          "species": "Rillaboom",
+          "usage": 0.4412
         },
         {
           "species": "Golisopod-Mega",
-          "usage": 0.8396
+          "usage": 0.2614
         },
         {
-          "species": "Sneasler",
-          "usage": 0.8284
-        },
-        {
-          "species": "Raichu-Mega-X",
-          "usage": 0.6679
-        },
-        {
-          "species": "Floette-Eternal-Mega",
-          "usage": 0.0896
+          "species": "Grimmsnarl",
+          "usage": 0.1765
         }
       ]
     },
-    "Corviknight": {
-      "species": "Corviknight",
-      "usage": 0.0273,
+    "Swampert-Mega": {
+      "species": "Swampert-Mega",
+      "usage": 0.0364,
       "moves": [
         {
-          "name": "Brave Bird",
-          "usage": 0.8566
-        },
-        {
-          "name": "Roost",
-          "usage": 0.757
-        },
-        {
-          "name": "Bulk Up",
-          "usage": 0.7131
-        },
-        {
-          "name": "Tailwind",
-          "usage": 0.4741
-        },
-        {
-          "name": "Iron Head",
-          "usage": 0.3028
-        },
-        {
-          "name": "Power Trip",
-          "usage": 0.2948
-        },
-        {
-          "name": "Body Press",
-          "usage": 0.255
-        },
-        {
           "name": "Protect",
-          "usage": 0.1434
+          "usage": 0.9659
         },
         {
-          "name": "Iron Defense",
-          "usage": 0.0877
-        },
-        {
-          "name": "Trick-or-Treat",
-          "usage": 0.0319
-        }
-      ],
-      "items": [
-        {
-          "name": "Leftovers",
-          "usage": 0.5418
-        },
-        {
-          "name": "Psychic Seed",
-          "usage": 0.2669
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.0757
-        },
-        {
-          "name": "Occa Berry",
-          "usage": 0.0359
-        },
-        {
-          "name": "Rocky Helmet",
-          "usage": 0.0279
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Mirror Armor",
-          "usage": 0.9721
-        },
-        {
-          "name": "Pressure",
-          "usage": 0.012
-        },
-        {
-          "name": "Unnerve",
-          "usage": 0.012
-        }
-      ],
-      "teammates": [
-        {
-          "species": "Tyranitar-Mega",
-          "usage": 0.6215
-        },
-        {
-          "species": "Excadrill",
-          "usage": 0.3665
-        },
-        {
-          "species": "Indeedee",
-          "usage": 0.3028
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.2948
-        },
-        {
-          "species": "Salamence-Mega",
-          "usage": 0.2829
-        },
-        {
-          "species": "Sinistcha",
-          "usage": 0.251
-        }
-      ]
-    },
-    "Metagross-Mega": {
-      "species": "Metagross-Mega",
-      "usage": 0.0257,
-      "moves": [
-        {
-          "name": "Psychic Fangs",
-          "usage": 0.9449
-        },
-        {
-          "name": "Protect",
-          "usage": 0.8517
-        },
-        {
-          "name": "Iron Head",
-          "usage": 0.4831
-        },
-        {
-          "name": "Steel Roller",
-          "usage": 0.4449
-        },
-        {
-          "name": "Stomping Tantrum",
-          "usage": 0.3898
-        },
-        {
-          "name": "Body Press",
-          "usage": 0.25
-        },
-        {
-          "name": "Bullet Punch",
-          "usage": 0.1949
+          "name": "Wave Crash",
+          "usage": 0.959
         },
         {
           "name": "Ice Punch",
-          "usage": 0.1229
+          "usage": 0.8532
         },
         {
-          "name": "Brick Break",
-          "usage": 0.1059
+          "name": "Earthquake",
+          "usage": 0.529
         },
         {
-          "name": "Meteor Mash",
-          "usage": 0.0763
+          "name": "High Horsepower",
+          "usage": 0.471
+        },
+        {
+          "name": "Rock Slide",
+          "usage": 0.0341
+        },
+        {
+          "name": "Flip Turn",
+          "usage": 0.0205
+        },
+        {
+          "name": "Bulk Up",
+          "usage": 0.0205
+        },
+        {
+          "name": "Liquidation",
+          "usage": 0.0205
+        },
+        {
+          "name": "Wide Guard",
+          "usage": 0.0171
         }
       ],
       "items": [
         {
-          "name": "Metagrossite",
+          "name": "Swampertite",
           "usage": 1
         }
       ],
       "abilities": [
         {
-          "name": "Clear Body",
-          "usage": 0.9364
+          "name": "Torrent",
+          "usage": 0.7338
         },
         {
-          "name": "Tough Claws",
-          "usage": 0.0636
+          "name": "Damp",
+          "usage": 0.215
+        },
+        {
+          "name": "Swift Swim",
+          "usage": 0.0512
         }
       ],
       "teammates": [
         {
-          "species": "Garchomp",
-          "usage": 0.3348
-        },
-        {
-          "species": "Charizard-Mega-Y",
-          "usage": 0.3093
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.2966
-        },
-        {
-          "species": "Indeedee",
-          "usage": 0.2881
+          "species": "Archaludon",
+          "usage": 0.8396
         },
         {
           "species": "Pelipper",
-          "usage": 0.2627
+          "usage": 0.7611
+        },
+        {
+          "species": "Grimmsnarl",
+          "usage": 0.314
         },
         {
           "species": "Rillaboom",
-          "usage": 0.2542
-        }
-      ]
-    },
-    "Vivillon": {
-      "species": "Vivillon",
-      "usage": 0.025,
-      "moves": [
-        {
-          "name": "Sleep Powder",
-          "usage": 0.9783
+          "usage": 0.2287
         },
-        {
-          "name": "Rage Powder",
-          "usage": 0.9261
-        },
-        {
-          "name": "Hurricane",
-          "usage": 0.8826
-        },
-        {
-          "name": "Protect",
-          "usage": 0.7391
-        },
-        {
-          "name": "Pollen Puff",
-          "usage": 0.1826
-        },
-        {
-          "name": "Tailwind",
-          "usage": 0.1304
-        },
-        {
-          "name": "Rain Dance",
-          "usage": 0.0522
-        },
-        {
-          "name": "String Shot",
-          "usage": 0.0522
-        },
-        {
-          "name": "Struggle Bug",
-          "usage": 0.0174
-        },
-        {
-          "name": "U-turn",
-          "usage": 0.013
-        }
-      ],
-      "items": [
-        {
-          "name": "Focus Sash",
-          "usage": 0.8522
-        },
-        {
-          "name": "Choice Scarf",
-          "usage": 0.1478
-        }
-      ],
-      "abilities": [
-        {
-          "name": "Compound Eyes",
-          "usage": 0.9609
-        },
-        {
-          "name": "Shield Dust",
-          "usage": 0.0261
-        },
-        {
-          "name": "Friend Guard",
-          "usage": 0.013
-        }
-      ],
-      "teammates": [
         {
           "species": "Incineroar",
-          "usage": 0.6565
-        },
-        {
-          "species": "Rillaboom",
-          "usage": 0.6348
-        },
-        {
-          "species": "Gengar-Mega",
-          "usage": 0.5609
+          "usage": 0.1945
         },
         {
           "species": "Politoed",
-          "usage": 0.2609
-        },
-        {
-          "species": "Primarina",
-          "usage": 0.2087
-        },
-        {
-          "species": "Farigiraf",
-          "usage": 0.2
+          "usage": 0.1775
         }
       ]
     },
-    "Ninetales-Alola": {
-      "species": "Ninetales-Alola",
-      "usage": 0.0213,
+    "Kommo-o": {
+      "species": "Kommo-o",
+      "usage": 0.032,
       "moves": [
         {
-          "name": "Blizzard",
-          "usage": 0.949
-        },
-        {
           "name": "Protect",
-          "usage": 0.5612
+          "usage": 0.9767
         },
         {
-          "name": "Aurora Veil",
-          "usage": 0.5357
+          "name": "Aura Sphere",
+          "usage": 0.9729
         },
         {
-          "name": "Moonblast",
-          "usage": 0.5
+          "name": "Clanging Scales",
+          "usage": 0.9535
         },
         {
-          "name": "Freeze-Dry",
-          "usage": 0.4745
+          "name": "Clangorous Soul",
+          "usage": 0.6163
         },
         {
-          "name": "Encore",
-          "usage": 0.2857
+          "name": "Flamethrower",
+          "usage": 0.3062
         },
         {
-          "name": "Icy Wind",
-          "usage": 0.2704
+          "name": "Vacuum Wave",
+          "usage": 0.0736
         },
         {
-          "name": "Hypnosis",
-          "usage": 0.0714
+          "name": "Draco Meteor",
+          "usage": 0.0194
         },
         {
-          "name": "Dazzling Gleam",
-          "usage": 0.0561
-        },
-        {
-          "name": "Trick-or-Treat",
-          "usage": 0.0408
+          "name": "Dragon Pulse",
+          "usage": 0.0116
         }
       ],
       "items": [
         {
-          "name": "Choice Scarf",
-          "usage": 0.3214
-        },
-        {
-          "name": "Focus Sash",
-          "usage": 0.2806
-        },
-        {
-          "name": "Light Clay",
-          "usage": 0.2551
-        },
-        {
-          "name": "Never-Melt Ice",
-          "usage": 0.0765
-        },
-        {
-          "name": "Sitrus Berry",
-          "usage": 0.0153
+          "name": "Leftovers",
+          "usage": 0.4884
         },
         {
           "name": "Life Orb",
-          "usage": 0.0153
+          "usage": 0.345
         },
         {
-          "name": "King's Rock",
-          "usage": 0.0102
+          "name": "Dragon Fang",
+          "usage": 0.093
         },
         {
-          "name": "Babiri Berry",
-          "usage": 0.0102
+          "name": "Sitrus Berry",
+          "usage": 0.0543
+        },
+        {
+          "name": "Choice Scarf",
+          "usage": 0.0116
         }
       ],
       "abilities": [
         {
-          "name": "Snow Warning",
-          "usage": 0.9745
+          "name": "Soundproof",
+          "usage": 0.8101
         },
         {
-          "name": "Snow Cloak",
-          "usage": 0.0153
+          "name": "Bulletproof",
+          "usage": 0.1318
         },
         {
-          "name": "Intimidate",
-          "usage": 0.0102
+          "name": "Overcoat",
+          "usage": 0.0581
         }
       ],
       "teammates": [
         {
           "species": "Rillaboom",
-          "usage": 0.3878
+          "usage": 0.469
         },
         {
           "species": "Incineroar",
-          "usage": 0.3724
-        },
-        {
-          "species": "Kingambit",
-          "usage": 0.2704
-        },
-        {
-          "species": "Sneasler",
-          "usage": 0.2296
+          "usage": 0.4302
         },
         {
           "species": "Gengar-Mega",
-          "usage": 0.2245
+          "usage": 0.3372
         },
         {
-          "species": "Raichu-Mega-Y",
-          "usage": 0.1939
+          "species": "Kingambit",
+          "usage": 0.2868
+        },
+        {
+          "species": "Sneasler",
+          "usage": 0.2209
+        },
+        {
+          "species": "Indeedee",
+          "usage": 0.2132
         }
       ]
     },
-    "Glimmora": {
-      "species": "Glimmora",
-      "usage": 0.0212,
+    "Annihilape": {
+      "species": "Annihilape",
+      "usage": 0.0318,
       "moves": [
         {
-          "name": "Power Gem",
-          "usage": 0.9846
+          "name": "Close Combat",
+          "usage": 0.6172
         },
         {
-          "name": "Earth Power",
-          "usage": 0.9795
-        },
-        {
-          "name": "Sludge Bomb",
-          "usage": 0.9744
-        },
-        {
-          "name": "Spiky Shield",
-          "usage": 0.959
+          "name": "Rage Fist",
+          "usage": 0.4297
         },
         {
           "name": "Protect",
-          "usage": 0.0256
+          "usage": 0.418
         },
         {
-          "name": "Energy Ball",
-          "usage": 0.0205
+          "name": "Ice Punch",
+          "usage": 0.4102
         },
         {
-          "name": "Mortal Spin",
-          "usage": 0.0154
+          "name": "Drain Punch",
+          "usage": 0.3594
         },
         {
-          "name": "Toxic",
-          "usage": 0.0154
+          "name": "Phantom Force",
+          "usage": 0.3008
         },
         {
-          "name": "Sludge Wave",
-          "usage": 0.0154
+          "name": "Shadow Claw",
+          "usage": 0.2969
+        },
+        {
+          "name": "Bulk Up",
+          "usage": 0.2617
+        },
+        {
+          "name": "Rock Tomb",
+          "usage": 0.207
+        },
+        {
+          "name": "U-turn",
+          "usage": 0.1914
+        }
+      ],
+      "items": [
+        {
+          "name": "Choice Scarf",
+          "usage": 0.5547
+        },
+        {
+          "name": "Leftovers",
+          "usage": 0.1758
+        },
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.0781
+        },
+        {
+          "name": "Life Orb",
+          "usage": 0.0586
+        },
+        {
+          "name": "Focus Sash",
+          "usage": 0.0352
+        },
+        {
+          "name": "Spell Tag",
+          "usage": 0.0234
+        },
+        {
+          "name": "Psychic Seed",
+          "usage": 0.0195
+        },
+        {
+          "name": "Kasib Berry",
+          "usage": 0.0156
+        },
+        {
+          "name": "Expert Belt",
+          "usage": 0.0117
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Defiant",
+          "usage": 0.9883
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Charizard-Mega-Y",
+          "usage": 0.2656
+        },
+        {
+          "species": "Rillaboom",
+          "usage": 0.2188
+        },
+        {
+          "species": "Archaludon",
+          "usage": 0.1836
+        },
+        {
+          "species": "Grimmsnarl",
+          "usage": 0.1797
+        },
+        {
+          "species": "Pelipper",
+          "usage": 0.1719
+        },
+        {
+          "species": "Sinistcha",
+          "usage": 0.1523
+        }
+      ]
+    },
+    "Basculegion-F": {
+      "species": "Basculegion-F",
+      "usage": 0.0308,
+      "moves": [
+        {
+          "name": "Shadow Ball",
+          "usage": 0.9919
+        },
+        {
+          "name": "Muddy Water",
+          "usage": 0.9677
+        },
+        {
+          "name": "Ice Beam",
+          "usage": 0.9557
+        },
+        {
+          "name": "Protect",
+          "usage": 0.9436
+        },
+        {
+          "name": "Icy Wind",
+          "usage": 0.0363
+        },
+        {
+          "name": "Flip Turn",
+          "usage": 0.0242
+        },
+        {
+          "name": "Hydro Pump",
+          "usage": 0.0242
+        },
+        {
+          "name": "Soak",
+          "usage": 0.0121
+        },
+        {
+          "name": "Aqua Jet",
+          "usage": 0.0121
+        },
+        {
+          "name": "Last Respects",
+          "usage": 0.0121
         }
       ],
       "items": [
         {
           "name": "Focus Sash",
-          "usage": 0.518
+          "usage": 0.8307
         },
         {
           "name": "Life Orb",
-          "usage": 0.441
+          "usage": 0.0605
         },
         {
           "name": "Choice Scarf",
-          "usage": 0.0154
+          "usage": 0.0564
         },
         {
-          "name": "Air Balloon",
-          "usage": 0.0103
+          "name": "Kasib Berry",
+          "usage": 0.0282
+        },
+        {
+          "name": "Mystic Water",
+          "usage": 0.0121
         }
       ],
       "abilities": [
         {
-          "name": "Toxic Debris",
-          "usage": 0.9846
+          "name": "Swift Swim",
+          "usage": 0.8831
         },
         {
-          "name": "Corrosion",
-          "usage": 0.0154
+          "name": "Adaptability",
+          "usage": 0.1169
         }
       ],
       "teammates": [
         {
-          "species": "Whimsicott",
-          "usage": 0.5949
+          "species": "Archaludon",
+          "usage": 0.8871
         },
         {
-          "species": "Garchomp",
-          "usage": 0.441
+          "species": "Pelipper",
+          "usage": 0.8669
         },
         {
-          "species": "Charizard-Mega-Y",
-          "usage": 0.4359
+          "species": "Sneasler",
+          "usage": 0.7581
         },
         {
-          "species": "Indeedee",
-          "usage": 0.4103
+          "species": "Golisopod-Mega",
+          "usage": 0.7177
         },
         {
-          "species": "Staraptor-Mega",
-          "usage": 0.3795
+          "species": "Raichu-Mega-X",
+          "usage": 0.629
         },
         {
-          "species": "Kingambit",
-          "usage": 0.2256
+          "species": "Raichu-Mega-Y",
+          "usage": 0.0887
         }
       ]
     },
     "Glimmora-Mega": {
       "species": "Glimmora-Mega",
-      "usage": 0.0209,
+      "usage": 0.0294,
       "moves": [
         {
-          "name": "Earth Power",
-          "usage": 0.9792
+          "name": "Power Gem",
+          "usage": 0.9958
         },
         {
-          "name": "Power Gem",
-          "usage": 0.9792
+          "name": "Earth Power",
+          "usage": 0.9747
         },
         {
           "name": "Sludge Bomb",
-          "usage": 0.974
+          "usage": 0.962
         },
         {
           "name": "Spiky Shield",
-          "usage": 0.9479
-        },
-        {
-          "name": "Trick-or-Treat",
-          "usage": 0.0417
-        },
-        {
-          "name": "Protect",
-          "usage": 0.0365
+          "usage": 0.962
         },
         {
           "name": "Sludge Wave",
-          "usage": 0.0208
+          "usage": 0.0506
         },
         {
-          "name": "Substitute",
-          "usage": 0.0104
+          "name": "Protect",
+          "usage": 0.038
+        },
+        {
+          "name": "Toxic",
+          "usage": 0.0127
         }
       ],
       "items": [
@@ -5380,41 +4828,513 @@
       "abilities": [
         {
           "name": "Toxic Debris",
-          "usage": 0.9635
+          "usage": 0.9662
         },
         {
           "name": "Adaptability",
-          "usage": 0.0156
+          "usage": 0.0253
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Kingambit",
+          "usage": 0.5274
         },
         {
-          "name": "Intimidate",
-          "usage": 0.0104
+          "species": "Rillaboom",
+          "usage": 0.481
+        },
+        {
+          "species": "Garchomp",
+          "usage": 0.2954
+        },
+        {
+          "species": "Whimsicott",
+          "usage": 0.2785
+        },
+        {
+          "species": "Volcarona",
+          "usage": 0.2658
+        },
+        {
+          "species": "Basculegion",
+          "usage": 0.2405
+        }
+      ]
+    },
+    "Glimmora": {
+      "species": "Glimmora",
+      "usage": 0.0289,
+      "moves": [
+        {
+          "name": "Power Gem",
+          "usage": 0.9914
+        },
+        {
+          "name": "Earth Power",
+          "usage": 0.97
+        },
+        {
+          "name": "Sludge Bomb",
+          "usage": 0.9485
+        },
+        {
+          "name": "Spiky Shield",
+          "usage": 0.9442
+        },
+        {
+          "name": "Protect",
+          "usage": 0.0429
+        },
+        {
+          "name": "Sludge Wave",
+          "usage": 0.0258
+        },
+        {
+          "name": "Energy Ball",
+          "usage": 0.0172
+        },
+        {
+          "name": "Mortal Spin",
+          "usage": 0.0129
+        }
+      ],
+      "items": [
+        {
+          "name": "Life Orb",
+          "usage": 0.5022
+        },
+        {
+          "name": "Focus Sash",
+          "usage": 0.4378
+        },
+        {
+          "name": "Expert Belt",
+          "usage": 0.0215
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Toxic Debris",
+          "usage": 0.9785
+        },
+        {
+          "name": "Corrosion",
+          "usage": 0.0172
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Whimsicott",
+          "usage": 0.5837
+        },
+        {
+          "species": "Garchomp",
+          "usage": 0.4421
+        },
+        {
+          "species": "Charizard-Mega-Y",
+          "usage": 0.3991
+        },
+        {
+          "species": "Kingambit",
+          "usage": 0.2875
+        },
+        {
+          "species": "Indeedee",
+          "usage": 0.2704
+        },
+        {
+          "species": "Staraptor-Mega",
+          "usage": 0.2532
+        }
+      ]
+    },
+    "Metagross-Mega": {
+      "species": "Metagross-Mega",
+      "usage": 0.0267,
+      "moves": [
+        {
+          "name": "Protect",
+          "usage": 0.8977
+        },
+        {
+          "name": "Psychic Fangs",
+          "usage": 0.893
+        },
+        {
+          "name": "Iron Head",
+          "usage": 0.614
+        },
+        {
+          "name": "Stomping Tantrum",
+          "usage": 0.4233
+        },
+        {
+          "name": "Steel Roller",
+          "usage": 0.2791
+        },
+        {
+          "name": "Ice Punch",
+          "usage": 0.2
+        },
+        {
+          "name": "Body Press",
+          "usage": 0.1814
+        },
+        {
+          "name": "Bullet Punch",
+          "usage": 0.107
+        },
+        {
+          "name": "Meteor Mash",
+          "usage": 0.0465
+        },
+        {
+          "name": "Cosmic Power",
+          "usage": 0.0419
+        }
+      ],
+      "items": [
+        {
+          "name": "Metagrossite",
+          "usage": 1
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Clear Body",
+          "usage": 0.9488
+        },
+        {
+          "name": "Tough Claws",
+          "usage": 0.0372
+        },
+        {
+          "name": "Light Metal",
+          "usage": 0.014
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Sneasler",
+          "usage": 0.2884
+        },
+        {
+          "species": "Rillaboom",
+          "usage": 0.2512
+        },
+        {
+          "species": "Grimmsnarl",
+          "usage": 0.2233
+        },
+        {
+          "species": "Basculegion",
+          "usage": 0.2047
+        },
+        {
+          "species": "Pelipper",
+          "usage": 0.1907
+        },
+        {
+          "species": "Archaludon",
+          "usage": 0.1907
+        }
+      ]
+    },
+    "Ninetales-Alola": {
+      "species": "Ninetales-Alola",
+      "usage": 0.0211,
+      "moves": [
+        {
+          "name": "Blizzard",
+          "usage": 0.9235
+        },
+        {
+          "name": "Protect",
+          "usage": 0.6529
+        },
+        {
+          "name": "Aurora Veil",
+          "usage": 0.5824
+        },
+        {
+          "name": "Freeze-Dry",
+          "usage": 0.5177
+        },
+        {
+          "name": "Moonblast",
+          "usage": 0.5118
+        },
+        {
+          "name": "Encore",
+          "usage": 0.2529
+        },
+        {
+          "name": "Icy Wind",
+          "usage": 0.2294
+        },
+        {
+          "name": "Disable",
+          "usage": 0.0706
+        },
+        {
+          "name": "Hypnosis",
+          "usage": 0.0529
+        },
+        {
+          "name": "Dazzling Gleam",
+          "usage": 0.0412
+        }
+      ],
+      "items": [
+        {
+          "name": "Light Clay",
+          "usage": 0.3059
+        },
+        {
+          "name": "Focus Sash",
+          "usage": 0.2647
+        },
+        {
+          "name": "Choice Scarf",
+          "usage": 0.2
+        },
+        {
+          "name": "Never-Melt Ice",
+          "usage": 0.1765
+        },
+        {
+          "name": "Leftovers",
+          "usage": 0.0118
+        },
+        {
+          "name": "Bright Powder",
+          "usage": 0.0118
+        },
+        {
+          "name": "King's Rock",
+          "usage": 0.0118
+        },
+        {
+          "name": "Sitrus Berry",
+          "usage": 0.0118
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Snow Warning",
+          "usage": 0.9941
         }
       ],
       "teammates": [
         {
           "species": "Rillaboom",
-          "usage": 0.5833
+          "usage": 0.3941
         },
         {
-          "species": "Volcarona",
-          "usage": 0.3906
+          "species": "Incineroar",
+          "usage": 0.3177
         },
         {
           "species": "Kingambit",
-          "usage": 0.3333
+          "usage": 0.2529
         },
         {
-          "species": "Basculegion",
-          "usage": 0.2448
+          "species": "Sneasler",
+          "usage": 0.2353
         },
         {
           "species": "Garchomp",
-          "usage": 0.2344
+          "usage": 0.1823
         },
         {
-          "species": "Whimsicott",
-          "usage": 0.2292
+          "species": "Basculegion",
+          "usage": 0.1706
+        }
+      ]
+    },
+    "Vivillon": {
+      "species": "Vivillon",
+      "usage": 0.0185,
+      "moves": [
+        {
+          "name": "Sleep Powder",
+          "usage": 0.9866
+        },
+        {
+          "name": "Hurricane",
+          "usage": 0.8725
+        },
+        {
+          "name": "Rage Powder",
+          "usage": 0.8255
+        },
+        {
+          "name": "Protect",
+          "usage": 0.698
+        },
+        {
+          "name": "Pollen Puff",
+          "usage": 0.1946
+        },
+        {
+          "name": "Rain Dance",
+          "usage": 0.1879
+        },
+        {
+          "name": "Tailwind",
+          "usage": 0.1208
+        },
+        {
+          "name": "Bug Buzz",
+          "usage": 0.0537
+        },
+        {
+          "name": "Struggle Bug",
+          "usage": 0.0201
+        },
+        {
+          "name": "U-turn",
+          "usage": 0.0201
+        }
+      ],
+      "items": [
+        {
+          "name": "Focus Sash",
+          "usage": 0.745
+        },
+        {
+          "name": "Choice Scarf",
+          "usage": 0.255
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Compound Eyes",
+          "usage": 0.9799
+        },
+        {
+          "name": "Friend Guard",
+          "usage": 0.0201
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Incineroar",
+          "usage": 0.4765
+        },
+        {
+          "species": "Gengar-Mega",
+          "usage": 0.4497
+        },
+        {
+          "species": "Rillaboom",
+          "usage": 0.4362
+        },
+        {
+          "species": "Farigiraf",
+          "usage": 0.2886
+        },
+        {
+          "species": "Blastoise-Mega",
+          "usage": 0.2215
+        },
+        {
+          "species": "Torkoal",
+          "usage": 0.2148
+        }
+      ]
+    },
+    "Blastoise-Mega": {
+      "species": "Blastoise-Mega",
+      "usage": 0.0181,
+      "moves": [
+        {
+          "name": "Water Spout",
+          "usage": 0.9384
+        },
+        {
+          "name": "Shell Smash",
+          "usage": 0.8219
+        },
+        {
+          "name": "Protect",
+          "usage": 0.7603
+        },
+        {
+          "name": "Dark Pulse",
+          "usage": 0.6301
+        },
+        {
+          "name": "Terrain Pulse",
+          "usage": 0.2603
+        },
+        {
+          "name": "Fake Out",
+          "usage": 0.2192
+        },
+        {
+          "name": "Aura Sphere",
+          "usage": 0.1644
+        },
+        {
+          "name": "Ice Beam",
+          "usage": 0.048
+        },
+        {
+          "name": "Water Pulse",
+          "usage": 0.0411
+        },
+        {
+          "name": "Dragon Pulse",
+          "usage": 0.0342
+        }
+      ],
+      "items": [
+        {
+          "name": "Blastoisinite",
+          "usage": 1
+        }
+      ],
+      "abilities": [
+        {
+          "name": "Rain Dish",
+          "usage": 0.6986
+        },
+        {
+          "name": "Torrent",
+          "usage": 0.2877
+        },
+        {
+          "name": "Mega Launcher",
+          "usage": 0.0137
+        }
+      ],
+      "teammates": [
+        {
+          "species": "Sinistcha",
+          "usage": 0.2945
+        },
+        {
+          "species": "Sneasler",
+          "usage": 0.2808
+        },
+        {
+          "species": "Farigiraf",
+          "usage": 0.274
+        },
+        {
+          "species": "Incineroar",
+          "usage": 0.2671
+        },
+        {
+          "species": "Vivillon",
+          "usage": 0.226
+        },
+        {
+          "species": "Indeedee-F",
+          "usage": 0.2192
         }
       ]
     }
